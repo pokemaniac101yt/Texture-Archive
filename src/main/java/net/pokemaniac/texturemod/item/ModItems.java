@@ -8,6 +8,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.*;
 import net.pokemaniac.texturemod.TextureArchive;
+import net.pokemaniac.texturemod.fluid.ModFluids;
 import net.pokemaniac.texturemod.item.custom.ChiselItem;
 
 import java.util.function.Function;
@@ -22,6 +23,9 @@ public class ModItems {
     public static final Item GOLDEN_CHISEL = registerItem("golden_chisel", properties -> new ChiselItem(ToolMaterial.GOLD, properties));
     public static final Item DIAMOND_CHISEL = registerItem("diamond_chisel", properties -> new ChiselItem(ToolMaterial.DIAMOND, properties));
     public static final Item NETHERITE_CHISEL = registerItem("netherite_chisel", properties -> new ChiselItem(ToolMaterial.NETHERITE, properties));
+
+    public static final Item LAVA_BUCKET_OLD = registerItem("lava_bucket_old", properties -> new BucketItem(ModFluids.LAVA_CLASSIC_0_0_13a.source(), properties.craftRemainder(Items.BUCKET).stacksTo(1)));
+    public static final Item WATER_BUCKET_OLD = registerItem("water_bucket_old", properties -> new BucketItem(ModFluids.WATER_CLASSIC_0_0_12a, properties.craftRemainder(Items.BUCKET).stacksTo(1)));
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {

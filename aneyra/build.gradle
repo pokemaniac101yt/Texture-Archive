@@ -18,6 +18,10 @@ tasks.withType(JavaCompile).configureEach {
     options.release = 25
 }
 
+loom {
+    accessWidenerPath = file("src/main/resources/aneyra.accesswidener")
+}
+
 java {
     withSourcesJar()
 

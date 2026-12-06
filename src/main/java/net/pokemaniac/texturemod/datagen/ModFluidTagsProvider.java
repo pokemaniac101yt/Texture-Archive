@@ -22,9 +22,9 @@ public class ModFluidTagsProvider extends FabricTagsProvider.FluidTagsProvider {
                 .add(ModFluids.FLOWING_WATER_ANEYRA_DEMO);
 
         valueLookupBuilder(FluidTags.LAVA)
-                .add(ModFluids.LAVA_CLASSIC_0_0_12a)
-                .add(ModFluids.FLOWING_LAVA_CLASSIC_0_0_12a)
-                .add(ModFluids.LAVA_CLASSIC_0_0_13a)
-                .add(ModFluids.FLOWING_LAVA_CLASSIC_0_0_13a);
+                .add(ModFluids.LAVA_CLASSIC_0_0_12a.source())
+                .add(ModFluids.LAVA_CLASSIC_0_0_12a.flowing())
+                .add(ModFluids.LAVA_CLASSIC_0_0_13a.source())
+                .add(ModFluids.LAVA_CLASSIC_0_0_13a.flowing());
     }
 }

@@ -33,30 +33,40 @@ import net.minecraft.world.level.material.FluidState;
 import org.jspecify.annotations.Nullable;
 
 import java.util.Optional;
+import java.util.Properties;
+import java.util.function.Supplier;
 
 public abstract class AneyraLavaFluid extends FlowingFluid {
-    Item Bucket = Items.LAVA_BUCKET;
-    Block Block;
+    Supplier<Item> bucket;
+    Supplier<Block> block;
+    float heightFactor;
+    int fastTick;
+    int slowTick;
+    Block stone;
 
-    public void setBucket(Item Bucket) {
-        this.Bucket = Bucket;
+    protected AneyraLavaFluid(AneyraFluidProperties.LavaProperties properties) {
+        super();
+        this.bucket = properties.bucket();
+        this.block = properties.block();
+        this.heightFactor = properties.heightFactor();
+        this.fastTick = properties.fastTick();
+        this.slowTick = properties.slowTick();
+        this.stone = properties.stone();
     }
-
-    public void setBlock(Block Block){this.Block = Block;}
 
     @Override
     public Item getBucket() {
-        return Bucket;
+        return bucket.get();
     }
 
     @Override
     protected BlockState createLegacyBlock(FluidState state) {
-        return Block.defaultBlockState().setValue(LiquidBlock.LEVEL, getLegacyLevel(state));
+        return block.get().defaultBlockState().setValue(LiquidBlock.LEVEL, getLegacyLevel(state));
     }
 
     @Override
     public float getOwnHeight(FluidState fluidState) {
-        return fluidState.getAmount() / 8.0F;
+        return fluidState.getAmount() / heightFactor;
     }
 
     @Override
@@ -173,7 +183,7 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
 
     @Override
     public int getTickDelay(final LevelReader level) {
-        return isFastLava(level) ? 10 : 30;
+        return isFastLava(level) ? fastTick : slowTick;
     }
 
     @Override
@@ -206,7 +216,7 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
             FluidState fluidState = level.getFluidState(pos);
             if (this.is(FluidTags.LAVA) && fluidState.is(FluidTags.WATER)) {
                 if (state.getBlock() instanceof LiquidBlock) {
-                    level.setBlock(pos, Blocks.STONE.defaultBlockState(), 3);
+                    level.setBlock(pos, stone.defaultBlockState(), 3);
                 }
 
                 this.fizz(level, pos);
@@ -237,16 +247,17 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
     }
 
     public static class Flowing extends AneyraLavaFluid {
+        Supplier<Fluid> Source;
+
+        public Flowing(AneyraFluidProperties.LavaProperties properties, Supplier<Fluid> source) {
+            super(properties);
+            this.Source = source;
+        }
+
         @Override
         protected void createFluidStateDefinition(StateDefinition.Builder<Fluid, FluidState> builder) {
             super.createFluidStateDefinition(builder);
             builder.add(LEVEL);
-        }
-
-        Fluid Source;
-
-        public void setSource(Fluid Source) {
-            this.Source = Source;
         }
 
         @Override
@@ -256,7 +267,7 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
 
         @Override
         public Fluid getSource() {
-            return Source;
+            return Source.get();
         }
 
         @Override
@@ -271,22 +282,22 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
 
         @Override
         public boolean isSame(Fluid fluid) {
-            return fluid == Source || fluid == this;
+            return fluid == Source.get() || fluid == this;
         }
 
     }
 
     public static class Source extends AneyraLavaFluid {
-        Fluid Flowing;
+        Supplier<Fluid> Flowing;
 
-
-        public void setFlowing(Fluid Flowing) {
-            this.Flowing = Flowing;
+        public Source(AneyraFluidProperties.LavaProperties properties, Supplier<Fluid> flowing) {
+            super(properties);
+            this.Flowing = flowing;
         }
 
         @Override
         public Fluid getFlowing() {
-            return Flowing;
+            return Flowing.get();
         }
 
         @Override
@@ -307,7 +318,7 @@ public abstract class AneyraLavaFluid extends FlowingFluid {
 
         @Override
         public boolean isSame(Fluid fluid) {
-            return fluid == this || fluid == Flowing;
+            return fluid == this || fluid == Flowing.get();
         }
     }
     }

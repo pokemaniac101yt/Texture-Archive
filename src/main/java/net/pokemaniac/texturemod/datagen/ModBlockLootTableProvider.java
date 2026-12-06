@@ -57,6 +57,9 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         dropSelf(ModBlocks.END_STONE_CLASSIC_0_0_14a);
 
+        dropSelf(ModBlocks.OBSIDIAN_CLASSIC_0_28);
+
+
         dropSelf(ModBlocks.SANDSTONE_BETA_1_2);
         dropSelf(ModBlocks.SANDSTONE_STAIRS_BETA_1_2);
         add(ModBlocks.SANDSTONE_SLAB_BETA_1_2, createSlabItemTable(ModBlocks.SANDSTONE_SLAB_BETA_1_2));

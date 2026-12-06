@@ -1,15 +1,25 @@
 {
   "stats": {
     "minecraft:used": {
-      "minecraft:spruce_log": 2
+      "minecraft:spruce_log": 2,
+      "texturemod:aneyra_sponge_demo": 3,
+      "texturemod:cobblestone_pre_classic_rd_131655": 1,
+      "minecraft:lava_bucket": 7,
+      "texturemod:sponge_classic_0_0_19a": 1
     },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 211,
-      "minecraft:total_world_time": 222,
-      "minecraft:leave_game": 1,
-      "minecraft:sneak_time": 7,
-      "minecraft:play_time": 211,
-      "minecraft:time_since_death": 211
+      "minecraft:sprint_one_cm": 452,
+      "minecraft:time_since_rest": 3963,
+      "minecraft:walk_one_cm": 6354,
+      "minecraft:total_world_time": 4298,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 10302,
+      "minecraft:walk_on_water_one_cm": 265,
+      "minecraft:crouch_one_cm": 129,
+      "minecraft:sneak_time": 122,
+      "minecraft:play_time": 3963,
+      "minecraft:jump": 15,
+      "minecraft:time_since_death": 3963
     }
   },
   "DataVersion": 4790

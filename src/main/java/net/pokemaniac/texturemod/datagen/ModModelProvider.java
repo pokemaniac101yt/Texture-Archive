@@ -1,5 +1,6 @@
 package net.pokemaniac.texturemod.datagen;
 
+import net.aneyra.datagen.AneyraBlockModelGenerators;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
@@ -7,8 +8,6 @@ import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.*;
 import net.pokemaniac.texturemod.block.ModBlocks;
 import net.pokemaniac.texturemod.item.ModItems;
-
-import static net.aneyra.datagen.AneyraBlockModelGenerators.generateCustomFamily;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricPackOutput output) {
@@ -42,18 +41,6 @@ public class ModModelProvider extends FabricModelProvider {
                 .slab(ModBlocks.COBBLESTONE_SLAB_PRE_CLASSIC_RD_20090515)
                 .wall(ModBlocks.COBBLESTONE_WALL_PRE_CLASSIC_RD_20090515);
 
-        generateCustomFamily(
-                blockModelGenerators,
-                0,
-                1,
-                ModBlocks.STONE_PRE_CLASSIC_RD_20090515,
-                null,
-                ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515,
-                ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515,
-                null,
-                ModBlocks.STONE_BUTTON_PRE_CLASSIC_RD_20090515,
-                ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515);
-
         blockModelGenerators.family(ModBlocks.OAK_PLANKS_PRE_CLASSIC_RD_20090515)
                 .stairs(ModBlocks.OAK_STAIRS_PRE_CLASSIC_RD_20090515)
                 .slab(ModBlocks.OAK_SLAB_PRE_CLASSIC_RD_20090515)
@@ -61,6 +48,17 @@ public class ModModelProvider extends FabricModelProvider {
                 .fenceGate(ModBlocks.OAK_FENCE_GATE_PRE_CLASSIC_RD_20090515)
                 .pressurePlate(ModBlocks.OAK_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515)
                 .button(ModBlocks.OAK_BUTTON_PRE_CLASSIC_RD_20090515);
+
+        AneyraBlockModelGenerators.registerBlockStateGenerator(
+                ModBlocks.STONE_PRE_CLASSIC_RD_20090515,
+                BlockModelGenerators::createMirroredCubeGenerator
+        );
+
+        blockModelGenerators.family(ModBlocks.STONE_PRE_CLASSIC_RD_20090515)
+                .stairs(ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515)
+                .slab(ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515)
+                .button(ModBlocks.STONE_BUTTON_PRE_CLASSIC_RD_20090515)
+                .pressurePlate(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515);
 
         blockModelGenerators.createTrivialCube(ModBlocks.BEDROCK_CLASSIC_0_0_12a);
 
@@ -72,18 +70,18 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.createTrivialCube(ModBlocks.SPONGE_CLASSIC_0_0_19a);
         blockModelGenerators.createTrivialCube(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a);
 
-        generateCustomFamily(
-                blockModelGenerators,
-                2,
-                0,
+        blockModelGenerators.createTrivialCube(ModBlocks.OBSIDIAN_CLASSIC_0_28);
+
+        AneyraBlockModelGenerators.registerTexturedModel(
                 ModBlocks.SANDSTONE_BETA_1_2,
-                null,
-                ModBlocks.SANDSTONE_STAIRS_BETA_1_2,
-                ModBlocks.SANDSTONE_SLAB_BETA_1_2,
-                ModBlocks.SANDSTONE_WALL_BETA_1_2,
-                null,
-                null
+                TexturedModel.TOP_BOTTOM_WITH_WALL
         );
+
+        blockModelGenerators.family(ModBlocks.SANDSTONE_BETA_1_2)
+                .stairs(ModBlocks.SANDSTONE_STAIRS_BETA_1_2)
+                .slab(ModBlocks.SANDSTONE_SLAB_BETA_1_2)
+                .wall(ModBlocks.SANDSTONE_WALL_BETA_1_2);
+
     }
 
     @Override
@@ -95,6 +93,9 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerators.generateFlatItem(ModItems.IRON_CHISEL, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.DIAMOND_CHISEL, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.NETHERITE_CHISEL, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerators.generateFlatItem(ModItems.WATER_BUCKET_OLD, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.LAVA_BUCKET_OLD, ModelTemplates.FLAT_ITEM);
     }
 
 

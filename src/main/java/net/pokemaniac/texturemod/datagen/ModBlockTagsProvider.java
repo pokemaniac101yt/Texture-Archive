@@ -30,7 +30,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
         valueLookupBuilder(BlockTags.DRAGON_IMMUNE)
                 .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a)
-                .add(ModBlocks.END_STONE_CLASSIC_0_0_14a);
+                .add(ModBlocks.END_STONE_CLASSIC_0_0_14a)
+                .add(ModBlocks.OBSIDIAN_CLASSIC_0_28);
 
         valueLookupBuilder(BlockTags.FEATURES_CANNOT_REPLACE)
                 .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a);
@@ -73,6 +74,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515)
                 .add(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515)
                 .add(ModBlocks.END_STONE_CLASSIC_0_0_14a)
+                .add(ModBlocks.OBSIDIAN_CLASSIC_0_28)
                 .add(ModBlocks.SANDSTONE_BETA_1_2)
                 .add(ModBlocks.SANDSTONE_STAIRS_BETA_1_2)
                 .add(ModBlocks.SANDSTONE_SLAB_BETA_1_2);

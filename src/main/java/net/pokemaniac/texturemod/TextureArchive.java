@@ -29,12 +29,12 @@ public class TextureArchive implements ModInitializer {
 					BlockTextureCycleGenerator.load(server);
 		});
 
-		ModCreativeModeTabs.registerModCreativeModeTabs();
 
-		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModFluids.register();
+		ModItems.registerModItems();
 
+		ModCreativeModeTabs.registerModCreativeModeTabs();
 		registerFlammables();
 	}
 

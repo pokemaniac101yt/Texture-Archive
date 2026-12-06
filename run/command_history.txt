@@ -34,3 +34,11 @@
 /fill 29 -59 -25 25 -62 -21 minecraft:water replace air
 /setblock ~ ~ ~ texturemod:water_block_aneyra_demo
 /setblock ~ ~ ~ texturemod:lava_block_classic_0_0_12a
+/setblock ~ ~ ~ texturemod:lava_block_classic_0_0_13a
+/setblock ~ ~ ~ texturemod:lava_block_classic_0_0_12a
+/setblock ~ ~ ~ texturemod:water_block_aneyra_demo
+/setblock ~ ~ ~ texturemod:lava_block_classic_0_0_13a
+/gamemode creative
+/setblock ~ ~ ~ texturemod:lava_block_classic_0_0_13a
+/gamemode survival
+/give Player501 cobblestone

@@ -412,6 +412,18 @@ public class ModBlocks {
                     ModTooltips.CLASSIC_0_0_14a_TOOLTIP
             );
 
+    public static final Block OBSIDIAN_CLASSIC_0_28 =
+            registerBlock("obsidian_classic_0_28",
+                    properties -> new Block(
+                            properties
+                                    .mapColor(MapColor.COLOR_BLACK)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(50.0F, 1200.0F)
+                    ),
+                    ModTooltips.CLASSIC_0_28_TOOLTIP
+            );
+
     /*
     BETA 1.2
      */

@@ -5,28 +5,38 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="29a4b595-ce7b-4f1d-90f7-122965dfb23f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/block/OriginalSpongeBlock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockStateGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLiquidBlock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aneyra/src/main/resources/aneyra.accesswidener" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/checksums.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/md5-checksums.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/sha1-checksums.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/executionHistory/executionHistory.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/executionHistory/executionHistory.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/fileHashes.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__net_minecraft_minecraft_merged_043a8b3edf_26_1_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_3_4_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_3_4_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_arm64_3_4_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_x86_3_4_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules/texturemod.main.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/texturemod.main.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules/texturemod.test.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/texturemod.test.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraBlockProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraBlockProperties.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraSpongeBlock.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraSpongeBlock.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraWetSpongeBlock.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraWetSpongeBlock.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/build.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockModelGenerators.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockModelGenerators.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLavaFluid.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLavaFluid.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraWaterFluid.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraWaterFluid.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/loom-cache/argFiles/runClient" beforeDir="false" afterPath="$PROJECT_DIR$/build/loom-cache/argFiles/runClient" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/command_history.txt" beforeDir="false" afterPath="$PROJECT_DIR$/run/command_history.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/wandering_trader.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/wandering_trader.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/weather.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/weather.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/chunk_tickets.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/chunk_tickets.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/raids.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.-1.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.0.mca" afterDir="false" />
@@ -50,14 +60,24 @@
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_nether/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_nether/data/minecraft/raids.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/fluid/water.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/fluid/water.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat_old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat_old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/dragon_immune.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/dragon_immune.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/mineable/pickaxe.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/mineable/pickaxe.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/TextureArchive.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/TextureArchive.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/block/ModBlocks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/block/ModBlocks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/creativemodetab/ModCreativeModeTabs.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/creativemodetab/ModCreativeModeTabs.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockLootTableProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockLootTableProvider.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockTagsProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockTagsProvider.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModFluidTagsProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModFluidTagsProvider.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModModelProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModModelProvider.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/fluid/ModFluids.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/fluid/ModFluids.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/item/ModItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/item/ModItems.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -97,6 +117,24 @@
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="texturemod" type="f1a62948:ProjectNode" />
                 <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="texturemod" type="f1a62948:ProjectNode" />
+                <item name="aneyra" type="2d1252cf:ModuleNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="texturemod" type="f1a62948:ProjectNode" />
+                <item name="aneyra" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="texturemod" type="f1a62948:ProjectNode" />
+                <item name="aneyra" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="fabric" type="c8890929:TasksNode$1" />
               </path>
             </expand>
             <select />
@@ -162,6 +200,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Gradle.Texture-Archive [:aneyra:genSources].executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Texture-Archive [:net.fabricmc.devlaunchinjector.Main.main()].executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Texture-Archive [build].executor&quot;: &quot;Run&quot;,
     &quot;Gradle.Texture-Archive [clean].executor&quot;: &quot;Run&quot;,
@@ -201,6 +240,31 @@
     </key>
   </component>
   <component name="RunManager" selected="Gradle.Texture-Archive [runClient]">
+    <configuration name="Texture-Archive [:aneyra:genSources]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":aneyra:genSources" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
     <configuration name="Texture-Archive [clean]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -366,6 +430,7 @@
       <list>
         <item itemvalue="Gradle.Texture-Archive [runClient]" />
         <item itemvalue="Gradle.Texture-Archive [runDatagen]" />
+        <item itemvalue="Gradle.Texture-Archive [:aneyra:genSources]" />
         <item itemvalue="Gradle.Texture-Archive [genSources]" />
         <item itemvalue="Gradle.Texture-Archive [clean]" />
       </list>
