@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.lwjgl:lwjgl-freetype:natives-windows:3.4.1-mojang-2.15.0.3" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.lwjgl" artifactId="lwjgl-freetype" version="3.4.1-mojang-2.15.0.3" baseVersion="3.4.1-mojang-2.15.0.3" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.4.1-mojang-2.15.0.3/c9d78fd1df6e7ff7eff4db0126786755a6a19cd9/lwjgl-freetype-3.4.1-mojang-2.15.0.3-natives-windows.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.4.1-mojang-2.15.0.3/60379db97116ee67fffbae0122b22d189fd2a4a/lwjgl-freetype-3.4.1-mojang-2.15.0.3-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

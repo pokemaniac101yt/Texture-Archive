@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:end_stone_classic_0_0_14a": 27
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 445,
+      "minecraft:time_since_rest": 1125,
+      "minecraft:walk_one_cm": 5524,
+      "minecraft:total_world_time": 1138,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 5965,
+      "minecraft:play_time": 1125,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 1125
+    }
+  },
+  "DataVersion": 4790
+}

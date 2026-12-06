@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:sponge": 872
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 424,
+      "minecraft:time_since_rest": 11623,
+      "minecraft:walk_one_cm": 1129,
+      "minecraft:total_world_time": 47782,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 396338,
+      "minecraft:walk_on_water_one_cm": 1404,
+      "minecraft:play_time": 11623,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 11623
+    }
+  },
+  "DataVersion": 4790
+}

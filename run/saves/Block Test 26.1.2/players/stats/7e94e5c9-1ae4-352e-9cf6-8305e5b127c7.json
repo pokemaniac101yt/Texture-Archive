@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:stone_pre_classic_rd_20090515": 6
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1240,
+      "minecraft:time_since_rest": 1167,
+      "minecraft:walk_one_cm": 554,
+      "minecraft:total_world_time": 1176,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6945,
+      "minecraft:play_time": 1167,
+      "minecraft:jump": 9,
+      "minecraft:time_since_death": 1167
+    }
+  },
+  "DataVersion": 4790
+}

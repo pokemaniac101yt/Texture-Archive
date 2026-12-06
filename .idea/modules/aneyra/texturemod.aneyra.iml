@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":aneyra" external.linked.project.path="$MODULE_DIR$/../../../aneyra" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="GRADLE" external.system.module.group="net.pokemaniac.texturemod" external.system.module.version="fabric-0.1.0-alpha+2026-09-13.01" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../aneyra">
+      <excludeFolder url="file://$MODULE_DIR$/../../../aneyra/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../../aneyra/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

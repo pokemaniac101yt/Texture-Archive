@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:sandstone_wall_beta_1_2": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 502,
+      "minecraft:walk_one_cm": 640,
+      "minecraft:total_world_time": 502,
+      "minecraft:fly_one_cm": 146,
+      "minecraft:play_time": 502,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 502
+    }
+  },
+  "DataVersion": 4790
+}

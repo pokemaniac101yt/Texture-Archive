@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:aneyra_sponge_demo": 8,
+      "minecraft:lava_bucket": 138,
+      "texturemod:aneyra_wet_sponge_demo": 1,
+      "minecraft:flint_and_steel": 1,
+      "texturemod:sandstone_stairs_beta_1_2": 1,
+      "minecraft:obsidian": 17
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 617,
+      "minecraft:time_since_rest": 2493,
+      "minecraft:walk_one_cm": 2913,
+      "minecraft:total_world_time": 3929,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 15792,
+      "minecraft:sneak_time": 55,
+      "minecraft:play_time": 2493,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 2493
+    }
+  },
+  "DataVersion": 4790
+}
