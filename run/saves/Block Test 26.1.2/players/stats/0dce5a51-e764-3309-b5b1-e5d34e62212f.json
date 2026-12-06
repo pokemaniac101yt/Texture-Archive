@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:water_bucket": 1,
+      "minecraft:obsidian": 32
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 934,
+      "minecraft:walk_one_cm": 3102,
+      "minecraft:total_world_time": 945,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2604,
+      "minecraft:walk_on_water_one_cm": 128,
+      "minecraft:sneak_time": 5,
+      "minecraft:play_time": 934,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 934
+    }
+  },
+  "DataVersion": 4790
+}

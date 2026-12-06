@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1766,
+      "minecraft:time_since_rest": 1359,
+      "minecraft:walk_one_cm": 1101,
+      "minecraft:total_world_time": 12374,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6233,
+      "minecraft:sneak_time": 6,
+      "minecraft:play_time": 1359,
+      "minecraft:jump": 25,
+      "minecraft:time_since_death": 1359
+    },
+    "minecraft:used": {
+      "texturemod:cobblestone_pre_classic_rd_20090515": 1
+    }
+  },
+  "DataVersion": 4790
+}

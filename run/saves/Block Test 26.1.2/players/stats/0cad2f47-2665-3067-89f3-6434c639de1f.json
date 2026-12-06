@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:water_bucket": 2,
+      "texturemod:sponge_classic_0_0_19a": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 870,
+      "minecraft:walk_one_cm": 3,
+      "minecraft:total_world_time": 870,
+      "minecraft:fly_one_cm": 134,
+      "minecraft:play_time": 870,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 870
+    }
+  },
+  "DataVersion": 4790
+}

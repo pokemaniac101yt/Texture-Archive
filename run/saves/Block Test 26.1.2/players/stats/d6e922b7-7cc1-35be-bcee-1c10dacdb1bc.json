@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:aneyra_sponge_demo": 46,
+      "minecraft:sponge": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 738,
+      "minecraft:time_since_rest": 7148,
+      "minecraft:walk_one_cm": 96,
+      "minecraft:total_world_time": 11888,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 416783,
+      "minecraft:walk_on_water_one_cm": 262,
+      "minecraft:sneak_time": 26,
+      "minecraft:play_time": 7148,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 7148
+    }
+  },
+  "DataVersion": 4790
+}
