@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 426,
+      "minecraft:total_world_time": 6066,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 3171,
+      "minecraft:walk_on_water_one_cm": 88,
+      "minecraft:play_time": 426,
+      "minecraft:time_since_death": 426
+    },
+    "minecraft:used": {
+      "texturemod:sponge_classic_0_0_19a": 1
+    }
+  },
+  "DataVersion": 4790
+}

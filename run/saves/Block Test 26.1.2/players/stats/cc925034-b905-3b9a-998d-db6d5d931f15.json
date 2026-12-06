@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "texturemod:cobblestone_slab_pre_classic_rd_131655": 1,
+      "texturemod:cobblestone_pre_classic_rd_131655": 4,
+      "texturemod:cobblestone_stairs_pre_classic_rd_131655": 1,
+      "texturemod:sandstone_stairs_beta_1_2": 1,
+      "texturemod:cobblestone_wall_pre_classic_rd_131655": 1,
+      "texturemod:sandstone_beta_1_2": 5,
+      "texturemod:sandstone_slab_beta_1_2": 1,
+      "texturemod:stone_pre_classic_rd_20090515": 13
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3961,
+      "minecraft:walk_one_cm": 2246,
+      "minecraft:total_world_time": 12442,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 8027,
+      "minecraft:crouch_one_cm": 57,
+      "minecraft:sneak_time": 60,
+      "minecraft:play_time": 3961,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 3961
+    }
+  },
+  "DataVersion": 4790
+}

@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:barrier": 1,
+      "texturemod:stone_pre_classic_rd_20090515": 18,
+      "texturemod:stone_slab_pre_classic_rd_20090515": 8,
+      "texturemod:stone_stairs_pre_classic_rd_20090515": 4,
+      "texturemod:stone_pressure_plate_pre_classic_rd_20090515": 4,
+      "texturemod:stone_button_pre_classic_rd_20090515": 4
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 220,
+      "minecraft:time_since_rest": 1665,
+      "minecraft:walk_one_cm": 6482,
+      "minecraft:total_world_time": 37534,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 8117,
+      "minecraft:play_time": 1665,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 1665
+    },
+    "minecraft:picked_up": {
+      "texturemod:stone_button_pre_classic_rd_20090515": 1
+    }
+  },
+  "DataVersion": 4790
+}

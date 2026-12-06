@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:water_bucket": 24,
+      "minecraft:sponge": 8,
+      "texturemod:sponge_classic_0_0_19a": 20,
+      "minecraft:bucket": 1,
+      "minecraft:obsidian": 20
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4695,
+      "minecraft:walk_one_cm": 926,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 445,
+      "minecraft:play_time": 4695,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 4695,
+      "minecraft:sprint_one_cm": 994,
+      "minecraft:total_world_time": 8782,
+      "minecraft:fly_one_cm": 14254,
+      "minecraft:crouch_one_cm": 38,
+      "minecraft:walk_on_water_one_cm": 808,
+      "minecraft:sneak_time": 96
+    }
+  },
+  "DataVersion": 4790
+}
