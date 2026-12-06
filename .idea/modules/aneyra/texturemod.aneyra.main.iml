@@ -18,8 +18,10 @@
   <component name="NewModuleRootManager">
     <output url="file://$MODULE_DIR$/../../../aneyra/build/classes/java/main" />
     <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../../Aneyra/src/main">
+      <sourceFolder url="file://$MODULE_DIR$/../../../../Aneyra/src/main/java" isTestSource="false" />
+    </content>
     <content url="file://$MODULE_DIR$/../../../aneyra/src/main">
-      <sourceFolder url="file://$MODULE_DIR$/../../../aneyra/src/main/java" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/../../../aneyra/src/main/resources" type="java-resource" />
     </content>
     <orderEntry type="inheritedJdk" />

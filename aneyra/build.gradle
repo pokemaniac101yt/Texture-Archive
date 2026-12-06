@@ -42,3 +42,13 @@ tasks.matching {
 }.configureEach {
     enabled = false
 }
+
+sourceSets {
+    main {
+        java {
+            setSrcDirs([
+                rootProject.file("../Aneyra/src/main/java")
+            ])
+        }
+    }
+}

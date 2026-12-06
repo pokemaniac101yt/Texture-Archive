@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="29a4b595-ce7b-4f1d-90f7-122965dfb23f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockStateGenerator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLiquidBlock.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/aneyra/src/main/resources/aneyra.accesswidener" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/checksums.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/md5-checksums.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/9.4.1/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.4.1/checksums/sha1-checksums.bin" afterDir="false" />
@@ -19,65 +17,265 @@
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__net_minecraft_minecraft_merged_043a8b3edf_26_1_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_3_4_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_3_4_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_arm64_3_4_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Gradle__org_lwjgl_lwjgl_freetype_natives_windows_x86_3_4_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/texturemod.main.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/texturemod.main.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules/texturemod.test.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/texturemod.test.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules/aneyra/texturemod.aneyra.main.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/aneyra/texturemod.aneyra.main.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/.gradle/loom-cache/launch.cfg" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/.gradle/loom-cache/launch.cfg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/.gradle/loom-cache/log4j.xml" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/.gradle/loom-cache/log4j.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/aneyra/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockModelGenerators.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockModelGenerators.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLavaFluid.java" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLavaFluid.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/aneyra/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/src/main/resources/fabric.mod.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/loom-cache/argFiles/runClient" beforeDir="false" afterPath="$PROJECT_DIR$/build/loom-cache/argFiles/runClient" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/libs/aneyra-fabric-0.1.0-alpha+2026-09-13.01-sources.jar" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/build/libs/aneyra-fabric-0.1.0-alpha+2026-09-13.01-sources.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/loom-cache/argFiles/runClient" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/resources/main/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/build/resources/main/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/compileTransaction/stash-dir/AneyraFluidProperties$LavaProperties.class.uniqueId1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/compileTransaction/stash-dir/AneyraFluidProperties.class.uniqueId4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/compileTransaction/stash-dir/AneyraLavaFluid$Flowing.class.uniqueId2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/compileTransaction/stash-dir/AneyraLavaFluid$Source.class.uniqueId0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/compileTransaction/stash-dir/AneyraLavaFluid.class.uniqueId3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/aneyra/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraBlockProperties.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraSpongeBlock.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/block/AneyraWetSpongeBlock.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockModelGenerators.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/datagen/AneyraBlockStateGenerator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraFluidProperties.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLavaFluid.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraLiquidBlock.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/aneyra/src/main/java/net/aneyra/fluid/AneyraWaterFluid.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/crash-reports/crash-2026-12-05_16.53.48-client.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/crash-reports/crash-2026-12-05_16.54.22-client.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/crash-reports/crash-2026-12-05_17.01.37-client.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-2.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-3.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-4.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-5.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-17-6.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-18-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-10-24-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-11-23-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-11-23-2.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-11-24-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-11-24-2.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-01-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-01-2.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-03-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-05-1.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-05-2.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/datagen/logs/2026-12-05-3.log.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/loom-cache/argFiles/runClient" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/bedrock_classic_0_0_12a.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/bedrock_classic_0_0_12a.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_slab_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_slab_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_stairs_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_stairs_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_wall_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_wall_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_wall_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/cobblestone_wall_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/dirt_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/dirt_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/grass_block_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/grass_block_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/grass_block_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/grass_block_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_fence_gate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_fence_gate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_fence_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_fence_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_planks_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_planks_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/oak_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/blockstates/stone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/bedrock_classic_0_0_12a.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/bedrock_classic_0_0_12a.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_slab_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_slab_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_stairs_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_stairs_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_wall_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_wall_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_wall_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/cobblestone_wall_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/copper_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/copper_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/diamond_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/diamond_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/dirt_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/dirt_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/golden_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/golden_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/grass_block_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/grass_block_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/grass_block_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/grass_block_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/iron_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/iron_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/netherite_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/netherite_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_fence_gate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_fence_gate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_fence_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_fence_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_planks_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_planks_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/oak_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/stone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/wooden_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/items/wooden_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/bedrock_classic_0_0_12a.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/bedrock_classic_0_0_12a.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_131655_top.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_131655_top.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_20090515_top.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_slab_pre_classic_rd_20090515_top.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655_inner.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655_inner.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655_outer.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_131655_outer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515_inner.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515_inner.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515_outer.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_stairs_pre_classic_rd_20090515_outer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_inventory.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_inventory.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_post.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_post.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_side.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_side.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_side_tall.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_131655_side_tall.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_inventory.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_inventory.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_post.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_post.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_side.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_side.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_side_tall.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/cobblestone_wall_pre_classic_rd_20090515_side_tall.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/dirt_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/dirt_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/grass_block_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/grass_block_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/grass_block_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/grass_block_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515_inventory.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515_inventory.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515_pressed.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_button_pre_classic_rd_20090515_pressed.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_open.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_open.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_wall.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_wall.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_wall_open.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_gate_pre_classic_rd_20090515_wall_open.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_inventory.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_inventory.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_post.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_post.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_side.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_fence_pre_classic_rd_20090515_side.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_planks_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_planks_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_pressure_plate_pre_classic_rd_20090515_down.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_pressure_plate_pre_classic_rd_20090515_down.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_slab_pre_classic_rd_20090515_top.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_slab_pre_classic_rd_20090515_top.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515_inner.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515_inner.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515_outer.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/oak_stairs_pre_classic_rd_20090515_outer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515_inventory.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515_inventory.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515_pressed.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_button_pre_classic_rd_20090515_pressed.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pressure_plate_pre_classic_rd_20090515_down.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_pressure_plate_pre_classic_rd_20090515_down.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_slab_pre_classic_rd_20090515_top.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_slab_pre_classic_rd_20090515_top.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515_inner.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515_inner.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515_outer.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/block/stone_stairs_pre_classic_rd_20090515_outer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/copper_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/copper_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/diamond_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/diamond_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/golden_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/golden_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/iron_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/iron_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/netherite_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/netherite_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/stone_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/stone_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/wooden_chisel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/texturemod/models/item/wooden_chisel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/animals_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/animals_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/blocks_wind_charge_explosions.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/blocks_wind_charge_explosions.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/convertable_to_mud.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/convertable_to_mud.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/dirt.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/dirt.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/features_cannot_replace.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/features_cannot_replace.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/fence_gates.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/fence_gates.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/foxes_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/foxes_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/frogs_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/frogs_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/geode_invalid_blocks.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/geode_invalid_blocks.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/grass_blocks.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/grass_blocks.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/infiniburn_end.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/infiniburn_end.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/infiniburn_overworld.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/infiniburn_overworld.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/mineable/shovel.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/mineable/shovel.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/parrots_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/parrots_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/planks.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/planks.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/rabbits_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/rabbits_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/sniffer_diggable_block.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/sniffer_diggable_block.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/stone_buttons.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/stone_buttons.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/stone_pressure_plates.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/stone_pressure_plates.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/supports_big_dripleaf.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/supports_big_dripleaf.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/valid_spawn.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/valid_spawn.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wither_immune.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wither_immune.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wolves_spawnable_on.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wolves_spawnable_on.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_buttons.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_buttons.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_fences.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_fences.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_pressure_plates.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_pressure_plates.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_slabs.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_slabs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_stairs.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/block/wooden_stairs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/dirt.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/dirt.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/enchantable/durability.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/enchantable/durability.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/fence_gates.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/fence_gates.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/grass_blocks.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/grass_blocks.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/planks.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/planks.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/stone_buttons.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/stone_buttons.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_buttons.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_buttons.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_fences.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_fences.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_pressure_plates.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_pressure_plates.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_slabs.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_slabs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_stairs.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/minecraft/tags/item/wooden_stairs.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_slab_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_slab_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_stairs_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_stairs_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/cobblestone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/oak_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/oak_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/oak_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/oak_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/stone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/stone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/stone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/building_blocks/stone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/decorations/oak_fence_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/decorations/oak_fence_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/cobblestone_wall_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/cobblestone_wall_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/cobblestone_wall_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/cobblestone_wall_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/misc/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_fence_gate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_fence_gate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/oak_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/stone_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/stone_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/stone_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/advancement/recipes/redstone/stone_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_slab_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_slab_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_stairs_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_stairs_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_wall_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_wall_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_wall_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/cobblestone_wall_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_fence_gate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_fence_gate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_fence_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_fence_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/oak_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_button_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_button_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_131655.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_131655.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pre_classic_rd_20090515_from_smelting_cobblestone_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pressure_plate_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_pressure_plate_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_slab_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_slab_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_stairs_pre_classic_rd_20090515.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/data/texturemod/recipe/stone_stairs_pre_classic_rd_20090515.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModBlocks$FlammableData.class.uniqueId10" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModBlocks.class.uniqueId6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModFluids$1Family.class.uniqueId0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModFluids$FluidFamily.class.uniqueId5" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModItemTagsProvider.class.uniqueId8" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModModelProvider.class.uniqueId9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModRecipeProvider$1.class.uniqueId4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/TextureArchive.class.uniqueId3" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/command_history.txt" beforeDir="false" afterPath="$PROJECT_DIR$/run/command_history.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/wandering_trader.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/wandering_trader.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/weather.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/data/minecraft/weather.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/data/minecraft/raids.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/entities/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/entities/r.0.0.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.-1.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/poi/r.-1.0.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.-2.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.-2.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-1.1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.-2.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.-2.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.-2.1.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.-2.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.-2.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.0.1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.-2.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.-2.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/overworld/region/r.1.1.mca" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_end/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_end/data/minecraft/raids.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_nether/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/dimensions/minecraft/the_nether/data/minecraft/raids.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/level.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/advancements/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/data/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/Block Test 26.1.2/players/stats/eed453d8-1b3a-3fa3-9fc5-1cf433d73521.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/dragon_immune.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/dragon_immune.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/mineable/pickaxe.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/mineable/pickaxe.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/TextureArchive.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/TextureArchive.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/block/ModBlocks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/block/ModBlocks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockLootTableProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockLootTableProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockTagsProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModBlockTagsProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModFluidTagsProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModFluidTagsProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModModelProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/datagen/ModModelProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/fluid/ModFluids.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/fluid/ModFluids.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/item/ModItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/pokemaniac/texturemod/item/ModItems.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,40 +300,6 @@
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="texturemod" type="f1a62948:ProjectNode" />
               </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="fabric" type="c8890929:TasksNode$1" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="aneyra" type="2d1252cf:ModuleNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="aneyra" type="2d1252cf:ModuleNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="texturemod" type="f1a62948:ProjectNode" />
-                <item name="aneyra" type="2d1252cf:ModuleNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="fabric" type="c8890929:TasksNode$1" />
-              </path>
             </expand>
             <select />
           </tree_state>
@@ -152,7 +316,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../Aneyra" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -196,34 +360,35 @@
 }</component>
   <component name="ProjectId" id="3EYYBy07uCt8bsxrrV7QP3jAykB" />
   <component name="ProjectViewState">
+    <option name="flattenModules" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Gradle.Texture-Archive [:aneyra:genSources].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [:net.fabricmc.devlaunchinjector.Main.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [build].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [genSources].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [runClient].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Texture-Archive [runDatagen].executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Fabric-26.1.2&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Minecraft Dev/Desktop/Texture-Archive/src/main/resources/assets/texturemod/textures/block&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.Texture-Archive [:aneyra:genSources].executor": "Run",
+    "Gradle.Texture-Archive [:net.fabricmc.devlaunchinjector.Main.main()].executor": "Run",
+    "Gradle.Texture-Archive [build].executor": "Run",
+    "Gradle.Texture-Archive [clean].executor": "Run",
+    "Gradle.Texture-Archive [genSources].executor": "Run",
+    "Gradle.Texture-Archive [runClient].executor": "Run",
+    "Gradle.Texture-Archive [runDatagen].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Minecraft Dev/Desktop/Texture-Archive/src/main/resources/assets/texturemod/textures/block",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Minecraft Dev\Desktop\Texture-Archive\src\main\resources\assets\texturemod\textures\block" />
