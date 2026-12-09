@@ -3,6 +3,7 @@ package net.pokemaniac.texturemod.datagen;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.pokemaniac.texturemod.TextureArchive;
 import net.pokemaniac.texturemod.block.ModBlocks;
@@ -59,6 +60,10 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.INFINIBURN_OVERWORLD)
                 .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get());
 
+        tag(BlockTags.MINEABLE_WITH_HOE)
+                .add(ModBlocks.SPONGE_CLASSIC_0_0_19a.get())
+                .add(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a.get());
+
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.COBBLESTONE_PRE_CLASSIC_RD_131655.get())
                 .add(ModBlocks.COBBLESTONE_STAIRS_PRE_CLASSIC_RD_131655.get())
@@ -67,12 +72,18 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.COBBLESTONE_STAIRS_PRE_CLASSIC_RD_20090515.get())
                 .add(ModBlocks.COBBLESTONE_SLAB_PRE_CLASSIC_RD_20090515.get())
                 .add(ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515.get())
-                .add(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get());
+                .add(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get())
+                .add(ModBlocks.SANDSTONE_BETA_1_2.get())
+                .add(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get())
+                .add(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get());
 
         tag(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_131655.get())
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_20090515.get())
                 .add(ModBlocks.DIRT_PRE_CLASSIC_RD_20090515.get());
+
+        tag(BlockTags.OVERWORLD_CARVER_REPLACEABLES)
+                .add(ModBlocks.SANDSTONE_BETA_1_2.get());
 
         tag(BlockTags.PARROTS_SPAWNABLE_ON)
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_131655.get())
@@ -85,10 +96,14 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_131655.get())
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_20090515.get());
 
+        tag(BlockTags.SCULK_REPLACEABLE)
+                .add(ModBlocks.SANDSTONE_BETA_1_2.get());
+
         tag(BlockTags.SLABS)
                 .add(ModBlocks.COBBLESTONE_SLAB_PRE_CLASSIC_RD_131655.get())
                 .add(ModBlocks.COBBLESTONE_SLAB_PRE_CLASSIC_RD_20090515.get())
-                .add(ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515.get());
+                .add(ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515.get())
+                .add(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get());
 
         tag(BlockTags.SNIFFER_DIGGABLE_BLOCK)
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_131655.get())
@@ -117,7 +132,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
 
         tag(BlockTags.WALLS)
                 .add(ModBlocks.COBBLESTONE_WALL_PRE_CLASSIC_RD_131655.get())
-                .add(ModBlocks.COBBLESTONE_WALL_PRE_CLASSIC_RD_20090515.get());
+                .add(ModBlocks.COBBLESTONE_WALL_PRE_CLASSIC_RD_20090515.get())
+                .add(ModBlocks.SANDSTONE_WALL_BETA_1_2.get());
 
         tag(BlockTags.WITHER_IMMUNE)
                 .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get());

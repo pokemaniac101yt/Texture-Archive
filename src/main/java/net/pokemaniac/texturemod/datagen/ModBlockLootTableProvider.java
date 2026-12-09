@@ -46,6 +46,18 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.OAK_FENCE_GATE_PRE_CLASSIC_RD_20090515.get());
         dropSelf(ModBlocks.OAK_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get());
         dropSelf(ModBlocks.OAK_BUTTON_PRE_CLASSIC_RD_20090515.get());
+
+        dropSelf(ModBlocks.SPONGE_CLASSIC_0_0_19a.get());
+        dropSelf(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a.get());
+
+        dropSelf(ModBlocks.SANDSTONE_BETA_1_2.get());
+        add(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get(), createSlabItemTable(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get()));
+        dropSelf(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get());
+        dropSelf(ModBlocks.SANDSTONE_WALL_BETA_1_2.get());
+
+
+        dropSelf(ModBlocks.ANEYRA_SPONGE_DEMO.get());
+        dropSelf(ModBlocks.ANEYRA_WET_SPONGE_DEMO.get());
     }
 
     @Override

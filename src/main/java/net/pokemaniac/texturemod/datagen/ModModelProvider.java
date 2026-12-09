@@ -1,6 +1,7 @@
 package net.pokemaniac.texturemod.datagen;
 
 import com.google.common.collect.ImmutableMap;
+import net.aneyra.datagen.AneyraBlockModelGenerators;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -100,18 +101,16 @@ public class ModModelProvider extends ModelProvider {
                 .slab(ModBlocks.COBBLESTONE_SLAB_PRE_CLASSIC_RD_20090515.get())
                 .wall(ModBlocks.COBBLESTONE_WALL_PRE_CLASSIC_RD_20090515.get());
 
-        generateCustomFamily(
-                blockModels,
-                true,
-                false,
-                false,
+        AneyraBlockModelGenerators.registerBlockStateGenerator(
                 ModBlocks.STONE_PRE_CLASSIC_RD_20090515.get(),
-                ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515.get(),
-                ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515.get(),
-                null,
-                ModBlocks.STONE_BUTTON_PRE_CLASSIC_RD_20090515.get(),
-                ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get()
+                BlockModelGenerators::createMirroredCubeGenerator
         );
+
+        blockModels.family(ModBlocks.STONE_PRE_CLASSIC_RD_20090515.get())
+                .stairs(ModBlocks.STONE_STAIRS_PRE_CLASSIC_RD_20090515.get())
+                .slab(ModBlocks.STONE_SLAB_PRE_CLASSIC_RD_20090515.get())
+                .button(ModBlocks.STONE_BUTTON_PRE_CLASSIC_RD_20090515.get())
+                .pressurePlate(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get());
 
         blockModels.family(ModBlocks.OAK_PLANKS_PRE_CLASSIC_RD_20090515.get())
                 .stairs(ModBlocks.OAK_STAIRS_PRE_CLASSIC_RD_20090515.get())
@@ -123,203 +122,27 @@ public class ModModelProvider extends ModelProvider {
 
         blockModels.createTrivialCube(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get());
 
+        blockModels.createTrivialCube(ModBlocks.SPONGE_CLASSIC_0_0_19a.get());
+        blockModels.createTrivialCube(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a.get());
+
+        AneyraBlockModelGenerators.registerTexturedModel(
+                ModBlocks.SANDSTONE_BETA_1_2.get(),
+                TexturedModel.TOP_BOTTOM_WITH_WALL
+        );
+
+        blockModels.family(ModBlocks.SANDSTONE_BETA_1_2.get())
+                .stairs(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get())
+                .slab(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get())
+                .wall(ModBlocks.SANDSTONE_WALL_BETA_1_2.get());
+
+        blockModels.createTrivialCube(ModBlocks.ANEYRA_SPONGE_DEMO.get());
+        blockModels.createTrivialCube(ModBlocks.ANEYRA_WET_SPONGE_DEMO.get());
+
         blockModels.createTrivialCube(ModBlocks.WATER_CLASSIC_0_0_12a.get());
         blockModels.createTrivialCube(ModBlocks.LAVA_CLASSIC_0_0_12a.get());
         blockModels.createTrivialCube(ModBlocks.LAVA_CLASSIC_0_0_13a.get());
 
     }
 
-    public void generateCustomFamily(
-            BlockModelGenerators blockModels,
-            boolean mirroredCube,
-            boolean mirroredColumn,
-            boolean northWestMirroredCube,
-            Block fullBlock,
-            @Nullable Block stairs,
-            @Nullable Block slab,
-            @Nullable Block wall,
-            @Nullable Block button,
-            @Nullable Block pressurePlate) {
 
-
-        TexturedModel model = TEXTURED_MODELS.getOrDefault(fullBlock, TexturedModel.CUBE.get(fullBlock));
-
-        TextureMapping fullBlockMapping =
-                TextureMapping.cube(fullBlock);
-
-        Variant fullBlockVariant;
-
-        assert model != null;
-        fullBlockVariant = BlockModelGenerators.plainModel(model.getTemplate().create(fullBlock, fullBlockMapping, blockModels.modelOutput));
-
-
-        if (mirroredCube) {
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createMirroredCubeGenerator(
-                            fullBlock,
-                            fullBlockVariant,
-                            fullBlockMapping,
-                            blockModels.modelOutput
-                    )
-            );
-        } else if (mirroredColumn) {
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createMirroredColumnGenerator(
-                            fullBlock,
-                            fullBlockVariant,
-                            fullBlockMapping,
-                            blockModels.modelOutput
-                    )
-            );
-        } else if (northWestMirroredCube) {
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createNorthWestMirroredCubeGenerator(
-                            fullBlock,
-                            fullBlockVariant,
-                            fullBlockMapping,
-                            blockModels.modelOutput
-                    )
-            );
-        }
-
-
-        if (stairs != null) {
-            Identifier inner = ModelTemplates.STAIRS_INNER.create(
-                    stairs,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier straight = ModelTemplates.STAIRS_STRAIGHT.create(
-                    stairs,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier outer = ModelTemplates.STAIRS_OUTER.create(
-                    stairs,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createStairs(
-                            stairs,
-                            plainVariant(inner),
-                            plainVariant(straight),
-                            plainVariant(outer)
-                    )
-            );
-        }
-
-
-        if (slab != null) {
-            Identifier bottom = ModelTemplates.SLAB_BOTTOM.create(
-                    slab,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier top = ModelTemplates.SLAB_TOP.create(
-                    slab,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createSlab(
-                            slab,
-                            plainVariant(bottom),
-                            plainVariant(top),
-                            plainVariant(ModelLocationUtils.getModelLocation(fullBlock))
-                    )
-            );
-        }
-
-        if (wall != null) {
-
-
-            Identifier post = ModelTemplates.WALL_POST.create(
-                    wall,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier lowSide = ModelTemplates.WALL_LOW_SIDE.create(
-                    wall,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier tallSide = ModelTemplates.WALL_TALL_SIDE.create(
-                    wall,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createWall(
-                            wall,
-                            plainVariant(post),
-                            plainVariant(lowSide),
-                            plainVariant(tallSide)
-                    )
-            );
-        }
-
-        if (pressurePlate != null) {
-
-            Identifier off = ModelTemplates.PRESSURE_PLATE_UP.create(
-                    pressurePlate,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier on = ModelTemplates.PRESSURE_PLATE_DOWN.create(
-                    pressurePlate,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createPressurePlate(
-                            pressurePlate,
-                            plainVariant(off),
-                            plainVariant(on)
-                    )
-            );
-        }
-
-        if (button != null) {
-            Identifier normal = ModelTemplates.BUTTON.create(
-                    button,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier pressed = ModelTemplates.BUTTON_PRESSED.create(
-                    button,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            Identifier inventory = ModelTemplates.BUTTON_INVENTORY.create(
-                    button,
-                    fullBlockMapping,
-                    blockModels.modelOutput
-            );
-
-            blockModels.registerSimpleItemModel(button, inventory);
-
-            blockModels.blockStateOutput.accept(
-                    BlockModelGenerators.createButton(
-                            button,
-                            plainVariant(normal),
-                            plainVariant(pressed)
-                    )
-            );
-        }
-
-    }
 }

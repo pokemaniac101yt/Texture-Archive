@@ -1,4 +1,4 @@
-// 26.1.2	2026-06-07T02:24:45.5298424	Tags for minecraft:block mod id texturemod
+// 26.1.2	2026-12-08T22:08:10.8729351	Tags for minecraft:block mod id texturemod
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/animals_spawnable_on.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/blocks_wind_charge_explosions.json
 032d243e1739600550e306f04f2da31ea2d9df1b data/minecraft/tags/block/convertable_to_mud.json
@@ -12,19 +12,22 @@ bf5c9b7ea3f32dcbfc0ec556bc887f193a12e6ed data/minecraft/tags/block/fence_gates.j
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/grass_blocks.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/infiniburn_end.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/infiniburn_overworld.json
-b60ec9570d2e0a9ecdba1496c0b54af314a1f0dc data/minecraft/tags/block/mineable/pickaxe.json
+2bce64b3eedcfb1aa7726827985016520fe81294 data/minecraft/tags/block/mineable/hoe.json
+f931aeb8769699ce9376babdc30757fb20fdbfd8 data/minecraft/tags/block/mineable/pickaxe.json
 ef006da275155d3a712baa7f3252d998d0b5b92b data/minecraft/tags/block/mineable/shovel.json
+184c95f8d7e1ba680f1cc774889a39f2e64da4fc data/minecraft/tags/block/overworld_carver_replaceables.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/parrots_spawnable_on.json
 027e4c3728aa322431b6f5769943ad1f70e205c1 data/minecraft/tags/block/planks.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/rabbits_spawnable_on.json
-8be7e948e7c431406f7dfb3cd09e01495a21848a data/minecraft/tags/block/slabs.json
+184c95f8d7e1ba680f1cc774889a39f2e64da4fc data/minecraft/tags/block/sculk_replaceable.json
+570978a4dbec0acd76bd24182c823521cf3c1c85 data/minecraft/tags/block/slabs.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/sniffer_diggable_block.json
 6e11d1f0f2eda03502559dd3ca8a729d69e56116 data/minecraft/tags/block/stairs.json
 284bf200f085f0f89fa9e66b127ab9d4f82536cd data/minecraft/tags/block/stone_buttons.json
 5eb6a8029d8318885c7709e9bec033967279f085 data/minecraft/tags/block/stone_pressure_plates.json
 ef006da275155d3a712baa7f3252d998d0b5b92b data/minecraft/tags/block/supports_big_dripleaf.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/valid_spawn.json
-5a13c98004e465993545865e6f7f6cfabb53d436 data/minecraft/tags/block/walls.json
+a7ccbcb784ac707f05a586bfd7ff6a9ed0cff3fb data/minecraft/tags/block/walls.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/wither_immune.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/wolves_spawnable_on.json
 b00f7729a38d8f59ce7dfd663880897ce7a60746 data/minecraft/tags/block/wooden_buttons.json

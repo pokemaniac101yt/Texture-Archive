@@ -1,5 +1,9 @@
 package net.pokemaniac.texturemod.block;
 
+import net.aneyra.block.AneyraBlockProperties;
+import net.aneyra.block.AneyraSpongeBlock;
+import net.aneyra.block.AneyraWetSpongeBlock;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -141,7 +145,7 @@ public class ModBlocks {
     public static final DeferredBlock<Block> COBBLESTONE_STAIRS_PRE_CLASSIC_RD_20090515 =
             registerBlock("cobblestone_stairs_pre_classic_rd_20090515",
                     properties -> new StairBlock(
-                            COBBLESTONE_PRE_CLASSIC_RD_131655.get().defaultBlockState(),
+                            COBBLESTONE_PRE_CLASSIC_RD_20090515.get().defaultBlockState(),
                             properties
                                     .mapColor(MapColor.STONE)
                                     .instrument(NoteBlockInstrument.BASEDRUM)
@@ -433,6 +437,111 @@ public class ModBlocks {
                             .sound(SoundType.EMPTY)
             )
     );
+
+    public static final DeferredBlock<Block> SPONGE_CLASSIC_0_0_19a =
+            registerBlock("sponge_classic_0_0_19a",
+                    properties -> new OriginalSpongeBlock(
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .strength(0.6F)
+                                    .sound(SoundType.SPONGE),
+
+                            AneyraBlockProperties.SpongeProperties.of()
+                                    .wetSponge(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a::get)
+                    )
+            );
+
+    public static final DeferredBlock<Block> WET_SPONGE_CLASSIC_0_0_19a =
+            registerBlock("wet_sponge_classic_0_0_19a",
+                    properties -> new AneyraWetSpongeBlock(
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .strength(0.6F)
+                                    .sound(SoundType.WET_SPONGE),
+
+                            AneyraBlockProperties.WetSpongeProperties.of()
+                                    .sponge(ModBlocks.SPONGE_CLASSIC_0_0_19a::get)
+                    )
+            );
+
+    public static final DeferredBlock<Block> SANDSTONE_BETA_1_2 =
+            registerBlock("sandstone_beta_1_2",
+                    properties -> new Block(
+                            properties
+                                    .mapColor(MapColor.SAND)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(0.8F)
+                    ),
+                    ModTooltips.BETA_1_2_TOOLTIP
+            );
+
+    public static final DeferredBlock<Block> SANDSTONE_SLAB_BETA_1_2 =
+            registerBlock("sandstone_slab_beta_1_2",
+                    properties -> new SlabBlock(
+                            properties
+                                    .mapColor(MapColor.SAND)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(2.0F, 6.0F)
+                    ),
+                    ModTooltips.BETA_1_2_TOOLTIP
+            );
+
+    public static final DeferredBlock<Block> SANDSTONE_STAIRS_BETA_1_2 =
+            registerBlock("sandstone_stairs_beta_1_2",
+                    properties -> new StairBlock(
+                            SANDSTONE_BETA_1_2.get().defaultBlockState(),
+                            properties
+                                    .mapColor(MapColor.SAND)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(2.0F, 6.0F)
+                    ),
+                    ModTooltips.BETA_1_2_TOOLTIP
+            );
+
+    public static final DeferredBlock<Block> SANDSTONE_WALL_BETA_1_2 =
+            registerBlock("sandstone_wall_beta_1_2",
+                    properties -> new WallBlock(
+                            properties
+                                    .mapColor(MapColor.SAND)
+                                    .instrument(NoteBlockInstrument.BASEDRUM)
+                                    .requiresCorrectToolForDrops()
+                                    .strength(0.8F)
+                                    .forceSolidOn()
+                    ),
+                    ModTooltips.BETA_1_2_TOOLTIP
+            );
+
+
+
+
+    public static final DeferredBlock<Block> ANEYRA_SPONGE_DEMO = registerBlock(
+            "aneyra_sponge_demo",
+            properties -> new OriginalSpongeBlock(
+                    properties
+                            .mapColor(MapColor.COLOR_YELLOW)
+                            .strength(0.6F)
+                            .sound(SoundType.SPONGE),
+                    AneyraBlockProperties.SpongeProperties.of()
+                            .fluid(FluidTags.LAVA)
+                            .wetSponge(ModBlocks.ANEYRA_WET_SPONGE_DEMO::get)
+            )
+    );
+
+    public static final DeferredBlock<Block> ANEYRA_WET_SPONGE_DEMO =
+            registerBlock("aneyra_wet_sponge_demo",
+                    properties -> new AneyraWetSpongeBlock(
+                            properties
+                                    .mapColor(MapColor.COLOR_YELLOW)
+                                    .strength(0.6F)
+                                    .sound(SoundType.WET_SPONGE),
+
+                            AneyraBlockProperties.WetSpongeProperties.of()
+                                    .sponge(ModBlocks.ANEYRA_SPONGE_DEMO::get)
+                    )
+            );
 
 
      /*
