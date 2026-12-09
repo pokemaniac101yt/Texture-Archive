@@ -1,5 +1,3 @@
-/enchant Player916 minecraft:silk_touch
-/enchant Player245 minecraft:unbreaking 3
 /enchant Player614 minecraft:unbreaking 3
 /enchant Player18 minecraft:unbreaking 3
 /enchant Player18 minecraft:mending
@@ -43,3 +41,10 @@
 /gamemode survival
 /give Player501 cobblestone
 /setblock ~ ~ ~ texturemod:lava_block_classic_0_0_13a
+/give Player455 texturemod:water_bucket_old
+/setblock ~ ~ ~ texturemod:water_block_aneyra_demo
+/give Player455 texturemod:water_bucket_old
+/give Player428 texturemod:water_bucket_old
+/give Player526 texturemod:water_bucket_old
+/setblock ~ ~ ~ texturemod:water_block_aneyra_demo
+/give Player526 texturemod:netherite_chisel

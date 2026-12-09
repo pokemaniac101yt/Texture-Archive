@@ -1,1 +1,29 @@
-{"stats":{"minecraft:custom":{"minecraft:jump":5,"minecraft:time_since_rest":570,"minecraft:sprint_one_cm":852,"minecraft:play_time":570,"minecraft:time_since_death":570,"minecraft:walk_one_cm":1925,"minecraft:total_world_time":570,"minecraft:fly_one_cm":2981},"minecraft:picked_up":{"texturemod:tnt_classic_0_28":1},"minecraft:used":{"texturemod:tnt_classic_0_26":2,"texturemod:tnt_classic_0_28":4,"minecraft:flint_and_steel":4}},"DataVersion":3953}
+{
+  "stats": {
+    "minecraft:mined": {
+      "texturemod:cobblestone_pre_classic_rd_20090515": 9
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 852,
+      "minecraft:time_since_rest": 2338,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 4999,
+      "minecraft:total_world_time": 2338,
+      "minecraft:fly_one_cm": 2981,
+      "minecraft:walk_on_water_one_cm": 747,
+      "minecraft:play_time": 2338,
+      "minecraft:jump": 11,
+      "minecraft:time_since_death": 2338
+    },
+    "minecraft:used": {
+      "texturemod:water_bucket_old": 1,
+      "minecraft:flint_and_steel": 4,
+      "minecraft:diamond_pickaxe": 9,
+      "texturemod:cobblestone_pre_classic_rd_20090515": 3
+    },
+    "minecraft:picked_up": {
+      "texturemod:cobblestone_pre_classic_rd_20090515": 8
+    }
+  },
+  "DataVersion": 4790
+}

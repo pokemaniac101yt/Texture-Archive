@@ -16,10 +16,10 @@ public class ModFluidTagsProvider extends FabricTagsProvider.FluidTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider registries) {
         valueLookupBuilder(FluidTags.WATER)
-                .add(ModFluids.WATER_CLASSIC_0_0_12a)
-                .add(ModFluids.FLOWING_WATER_CLASSIC_0_0_12a)
-                .add(ModFluids.WATER_ANEYRA_DEMO)
-                .add(ModFluids.FLOWING_WATER_ANEYRA_DEMO);
+                .add(ModFluids.WATER_CLASSIC_0_0_12a.source())
+                .add(ModFluids.WATER_CLASSIC_0_0_12a.flowing())
+                .add(ModFluids.WATER_ANEYRA_DEMO.source())
+                .add(ModFluids.WATER_ANEYRA_DEMO.flowing());
 
         valueLookupBuilder(FluidTags.LAVA)
                 .add(ModFluids.LAVA_CLASSIC_0_0_12a.source())
