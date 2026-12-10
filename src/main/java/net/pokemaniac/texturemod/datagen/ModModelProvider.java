@@ -26,43 +26,6 @@ public class ModModelProvider extends ModelProvider {
         super(output, TextureArchive.MOD_ID);
     }
 
-    public static final Map<Block, TexturedModel> TEXTURED_MODELS = ImmutableMap.<Block, TexturedModel>builder()
-            .put(Blocks.SANDSTONE, TexturedModel.TOP_BOTTOM_WITH_WALL.get(Blocks.SANDSTONE))
-            .put(Blocks.RED_SANDSTONE, TexturedModel.TOP_BOTTOM_WITH_WALL.get(Blocks.RED_SANDSTONE))
-            .put(Blocks.SMOOTH_SANDSTONE, TexturedModel.createAllSame(TextureMapping.getBlockTexture(Blocks.SANDSTONE, "_top")))
-            .put(Blocks.SMOOTH_RED_SANDSTONE, TexturedModel.createAllSame(TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top")))
-            .put(
-                    Blocks.CUT_SANDSTONE,
-                    TexturedModel.COLUMN.get(Blocks.SANDSTONE).updateTextures(m -> m.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.CUT_SANDSTONE)))
-            )
-            .put(
-                    Blocks.CUT_RED_SANDSTONE,
-                    TexturedModel.COLUMN
-                            .get(Blocks.RED_SANDSTONE)
-                            .updateTextures(m -> m.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.CUT_RED_SANDSTONE)))
-            )
-            .put(Blocks.QUARTZ_BLOCK, TexturedModel.COLUMN.get(Blocks.QUARTZ_BLOCK))
-            .put(Blocks.SMOOTH_QUARTZ, TexturedModel.createAllSame(TextureMapping.getBlockTexture(Blocks.QUARTZ_BLOCK, "_bottom")))
-            .put(Blocks.BLACKSTONE, TexturedModel.COLUMN_WITH_WALL.get(Blocks.BLACKSTONE))
-            .put(Blocks.DEEPSLATE, TexturedModel.COLUMN_WITH_WALL.get(Blocks.DEEPSLATE))
-            .put(
-                    Blocks.CHISELED_QUARTZ_BLOCK,
-                    TexturedModel.COLUMN
-                            .get(Blocks.CHISELED_QUARTZ_BLOCK)
-                            .updateTextures(m -> m.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.CHISELED_QUARTZ_BLOCK)))
-            )
-            .put(Blocks.CHISELED_SANDSTONE, TexturedModel.COLUMN.get(Blocks.CHISELED_SANDSTONE).updateTextures(m -> {
-                m.put(TextureSlot.END, TextureMapping.getBlockTexture(Blocks.SANDSTONE, "_top"));
-                m.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.CHISELED_SANDSTONE));
-            }))
-            .put(Blocks.CHISELED_RED_SANDSTONE, TexturedModel.COLUMN.get(Blocks.CHISELED_RED_SANDSTONE).updateTextures(m -> {
-                m.put(TextureSlot.END, TextureMapping.getBlockTexture(Blocks.RED_SANDSTONE, "_top"));
-                m.put(TextureSlot.SIDE, TextureMapping.getBlockTexture(Blocks.CHISELED_RED_SANDSTONE));
-            }))
-            .put(Blocks.CHISELED_TUFF_BRICKS, TexturedModel.COLUMN_WITH_WALL.get(Blocks.CHISELED_TUFF_BRICKS))
-            .put(Blocks.CHISELED_TUFF, TexturedModel.COLUMN_WITH_WALL.get(Blocks.CHISELED_TUFF))
-            .build();
-
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
         itemModels.generateFlatItem(ModItems.WOODEN_CHISEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
@@ -72,6 +35,16 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModItems.IRON_CHISEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModItems.DIAMOND_CHISEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModItems.NETHERITE_CHISEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModels.generateFlatItem(
+                ModItems.WATER_BUCKET_OLD.get(),
+                ModelTemplates.FLAT_ITEM
+        );
+
+        itemModels.generateFlatItem(
+                ModItems.LAVA_BUCKET_OLD.get(),
+                ModelTemplates.FLAT_ITEM
+        );
 
 
 
@@ -125,6 +98,8 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.SPONGE_CLASSIC_0_0_19a.get());
         blockModels.createTrivialCube(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a.get());
 
+        blockModels.createTrivialCube(ModBlocks.OBSIDIAN_CLASSIC_0_28.get());
+
         AneyraBlockModelGenerators.registerTexturedModel(
                 ModBlocks.SANDSTONE_BETA_1_2.get(),
                 TexturedModel.TOP_BOTTOM_WITH_WALL
@@ -138,9 +113,22 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.ANEYRA_SPONGE_DEMO.get());
         blockModels.createTrivialCube(ModBlocks.ANEYRA_WET_SPONGE_DEMO.get());
 
-        blockModels.createTrivialCube(ModBlocks.WATER_CLASSIC_0_0_12a.get());
-        blockModels.createTrivialCube(ModBlocks.LAVA_CLASSIC_0_0_12a.get());
-        blockModels.createTrivialCube(ModBlocks.LAVA_CLASSIC_0_0_13a.get());
+        blockModels.createParticleOnlyBlock(
+                ModBlocks.WATER_CLASSIC_0_0_12a.get()
+        );
+
+        blockModels.createParticleOnlyBlock(
+                ModBlocks.WATER_ANEYRA_DEMO.get(),
+                ModBlocks.WATER_CLASSIC_0_0_12a.get()
+        );
+
+        blockModels.createParticleOnlyBlock(
+                ModBlocks.LAVA_CLASSIC_0_0_12a.get()
+        );
+
+        blockModels.createParticleOnlyBlock(
+                ModBlocks.LAVA_CLASSIC_0_0_13a.get()
+        );
 
     }
 

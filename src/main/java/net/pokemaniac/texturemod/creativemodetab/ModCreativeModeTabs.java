@@ -58,18 +58,19 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ModBlocks.BEDROCK_CLASSIC_0_0_12a))
                     .title(Component.translatable("creativetab.texturemod.classic_blocks"))
-                    .withTabsAfter(Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "indev_blocks_tab"))
+                    .withTabsAfter(Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "beta_blocks_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.BEDROCK_CLASSIC_0_0_12a);
                         output.accept(ModBlocks.SPONGE_CLASSIC_0_0_19a);
                         output.accept(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a);
+                        output.accept(ModBlocks.OBSIDIAN_CLASSIC_0_28);
                     }).build());
 
     public static final Supplier<CreativeModeTab> BETA_BLOCKS = CREATIVE_MODE_TABS.register("beta_blocks_tab",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.BEDROCK_CLASSIC_0_0_12a))
-                    .title(Component.translatable("creativetab.texturemod.classic_blocks"))
-                    .withTabsAfter(Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "classic_blocks_tab"))
+                    .icon(() -> new ItemStack(ModBlocks.SANDSTONE_BETA_1_2))
+                    .title(Component.translatable("creativetab.texturemod.beta_blocks"))
+                    .withTabsAfter(Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "aneyra_blocks_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.SANDSTONE_BETA_1_2);
                         output.accept(ModBlocks.SANDSTONE_SLAB_BETA_1_2);
@@ -81,8 +82,11 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ModBlocks.ANEYRA_SPONGE_DEMO))
                     .title(Component.translatable("creativetab.texturemod.aneyra_demo"))
-                    .withTabsAfter(Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "beta_blocks_tab"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(ModBlocks.SANDSTONE_BETA_1_2);
+                        output.accept(ModBlocks.SANDSTONE_SLAB_BETA_1_2);
+                        output.accept(ModBlocks.SANDSTONE_STAIRS_BETA_1_2);
+                        output.accept(ModBlocks.SANDSTONE_WALL_BETA_1_2);
                         output.accept(ModBlocks.ANEYRA_SPONGE_DEMO);
                         output.accept(ModBlocks.ANEYRA_WET_SPONGE_DEMO);
                     }).build());

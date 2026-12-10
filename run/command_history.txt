@@ -17,3 +17,6 @@
 /setblock ~ ~ ~ texturemod:lava_classic_0_0_12a
 /setblock ~ ~ ~ texturemod:lava_classic_0_0_13a
 /setblock ~ ~ ~ texturemod:water_classic_0_0_12a
+/give dev texturemod:obsidian_classic_0_28
+/gamemode survival
+/give dev texturemod:aneyra_sponge_demo

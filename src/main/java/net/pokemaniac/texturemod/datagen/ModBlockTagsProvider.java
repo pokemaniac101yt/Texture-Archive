@@ -31,7 +31,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.DIRT_PRE_CLASSIC_RD_20090515.get());
 
         tag(BlockTags.DRAGON_IMMUNE)
-                .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get());
+                .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get())
+                .add(ModBlocks.OBSIDIAN_CLASSIC_0_28.get());
 
         tag(BlockTags.FEATURES_CANNOT_REPLACE)
                 .add(ModBlocks.BEDROCK_CLASSIC_0_0_12a.get());
@@ -75,7 +76,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.STONE_PRESSURE_PLATE_PRE_CLASSIC_RD_20090515.get())
                 .add(ModBlocks.SANDSTONE_BETA_1_2.get())
                 .add(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get())
-                .add(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get());
+                .add(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get())
+                .add(ModBlocks.OBSIDIAN_CLASSIC_0_28.get());
 
         tag(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(ModBlocks.GRASS_BLOCK_PRE_CLASSIC_RD_131655.get())

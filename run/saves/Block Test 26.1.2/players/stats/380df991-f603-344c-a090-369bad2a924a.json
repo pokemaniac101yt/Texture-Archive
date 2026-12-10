@@ -1,9 +1,38 @@
 {
   "stats": {
+    "minecraft:dropped": {
+      "minecraft:oak_fence_gate": 1,
+      "minecraft:flint_and_steel": 1,
+      "minecraft:barrier": 1,
+      "texturemod:oak_button_pre_classic_rd_20090515": 1,
+      "minecraft:oak_fence": 1,
+      "texturemod:oak_planks_pre_classic_rd_20090515": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 10,
+      "minecraft:time_since_rest": 121728,
+      "minecraft:walk_one_cm": 46147,
+      "minecraft:leave_game": 36,
+      "minecraft:play_time": 121728,
+      "minecraft:jump": 308,
+      "minecraft:time_since_death": 121728,
+      "minecraft:drop": 6,
+      "minecraft:sprint_one_cm": 19542,
+      "minecraft:fall_one_cm": 525,
+      "minecraft:total_world_time": 128051,
+      "minecraft:fly_one_cm": 219894,
+      "minecraft:walk_on_water_one_cm": 3490,
+      "minecraft:crouch_one_cm": 208,
+      "minecraft:sneak_time": 725
+    },
+    "minecraft:picked_up": {
+      "texturemod:oak_button_pre_classic_rd_20090515": 1,
+      "minecraft:flint_and_steel": 1
+    },
     "minecraft:used": {
       "minecraft:oak_fence": 8,
       "texturemod:grass_block_pre_classic_rd_131655": 14,
-      "minecraft:netherrack": 4,
+      "minecraft:netherrack": 5,
       "texturemod:oak_fence_pre_classic_rd_20090515": 9,
       "texturemod:cobblestone_wall_pre_classic_rd_131655": 6,
       "texturemod:dirt_pre_classic_rd_20090515": 45,
@@ -13,7 +42,7 @@
       "texturemod:stone_stairs_pre_classic_rd_20090515": 8,
       "texturemod:stone_button_pre_classic_rd_20090515": 10,
       "texturemod:wooden_chisel": 44,
-      "minecraft:water_bucket": 6,
+      "minecraft:water_bucket": 8,
       "texturemod:sponge_classic_0_0_19a": 8,
       "texturemod:cobblestone_pre_classic_rd_20090515": 1,
       "texturemod:iron_chisel": 18,
@@ -23,50 +52,26 @@
       "texturemod:oak_button_pre_classic_rd_20090515": 11,
       "minecraft:lava_bucket": 11,
       "minecraft:oak_button": 6,
+      "texturemod:sandstone_beta_1_2": 27,
       "texturemod:oak_fence_gate_pre_classic_rd_20090515": 9,
       "minecraft:oak_slab": 10,
       "texturemod:netherite_chisel": 6,
       "texturemod:stone_pressure_plate_pre_classic_rd_20090515": 3,
       "texturemod:oak_stairs_pre_classic_rd_20090515": 18,
       "texturemod:grass_block_pre_classic_rd_20090515": 13,
+      "texturemod:lava_bucket_old": 4,
       "minecraft:stone": 12,
       "minecraft:oak_stairs": 9,
       "texturemod:wet_sponge_classic_0_0_19a": 1,
-      "texturemod:aneyra_sponge_demo": 4,
+      "texturemod:obsidian_classic_0_28": 4,
+      "texturemod:aneyra_sponge_demo": 10,
       "minecraft:barrier": 2,
       "minecraft:flint_and_steel": 38,
-      "minecraft:bucket": 4,
+      "minecraft:bucket": 10,
+      "texturemod:sandstone_wall_beta_1_2": 8,
       "minecraft:oak_pressure_plate": 6,
       "minecraft:oak_planks": 64,
       "minecraft:oak_fence_gate": 12
-    },
-    "minecraft:custom": {
-      "minecraft:interact_with_crafting_table": 10,
-      "minecraft:time_since_rest": 116703,
-      "minecraft:walk_one_cm": 37445,
-      "minecraft:leave_game": 32,
-      "minecraft:play_time": 116703,
-      "minecraft:jump": 277,
-      "minecraft:time_since_death": 116703,
-      "minecraft:drop": 6,
-      "minecraft:sprint_one_cm": 17333,
-      "minecraft:total_world_time": 122974,
-      "minecraft:fly_one_cm": 206658,
-      "minecraft:walk_on_water_one_cm": 2247,
-      "minecraft:crouch_one_cm": 159,
-      "minecraft:sneak_time": 701
-    },
-    "minecraft:dropped": {
-      "minecraft:oak_fence_gate": 1,
-      "minecraft:flint_and_steel": 1,
-      "minecraft:barrier": 1,
-      "texturemod:oak_button_pre_classic_rd_20090515": 1,
-      "minecraft:oak_fence": 1,
-      "texturemod:oak_planks_pre_classic_rd_20090515": 1
-    },
-    "minecraft:picked_up": {
-      "texturemod:oak_button_pre_classic_rd_20090515": 1,
-      "minecraft:flint_and_steel": 1
     }
   },
   "DataVersion": 4790

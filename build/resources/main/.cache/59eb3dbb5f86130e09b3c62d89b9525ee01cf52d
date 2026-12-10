@@ -1,4 +1,4 @@
-// 26.1.2	2026-12-08T22:08:10.8699362	Loot Tables
+// 26.1.2	2026-12-09T16:24:42.2819506	Loot Tables
 a3ff93f7509210fb3e538d58019ddeb30074684f data/texturemod/loot_table/blocks/aneyra_sponge_demo.json
 0e51fd03dc96b64199de272d7bc6bc0bd90e7120 data/texturemod/loot_table/blocks/aneyra_wet_sponge_demo.json
 94e64dde34b71a5bf2d70aabebc2b5ddf5d883b4 data/texturemod/loot_table/blocks/cobblestone_pre_classic_rd_131655.json
@@ -19,6 +19,7 @@ c836a2602c60969f64127572e5cd0e72e7f19b7e data/texturemod/loot_table/blocks/dirt_
 269a1d8c9d60b67de101aa3ff2fb12a4dfdb2f07 data/texturemod/loot_table/blocks/oak_pressure_plate_pre_classic_rd_20090515.json
 4029cc4d6f2613064d78afb30d1c14ba52a43885 data/texturemod/loot_table/blocks/oak_slab_pre_classic_rd_20090515.json
 a9ae219ec2e57643848c5459516dc870bf0dbde8 data/texturemod/loot_table/blocks/oak_stairs_pre_classic_rd_20090515.json
+d0d7272c559ed498f53eb3592be9e314568fc3e8 data/texturemod/loot_table/blocks/obsidian_classic_0_28.json
 67c344cb028feb01d14221abe206699e79e9ffe2 data/texturemod/loot_table/blocks/sandstone_beta_1_2.json
 26053595c4582ff872451b27399a7c6cf3ffd0f2 data/texturemod/loot_table/blocks/sandstone_slab_beta_1_2.json
 2ee576fb95134f336405f6e26a31e40c9b0a81c8 data/texturemod/loot_table/blocks/sandstone_stairs_beta_1_2.json

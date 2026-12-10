@@ -3,6 +3,7 @@ package net.pokemaniac.texturemod.block;
 import net.aneyra.block.AneyraBlockProperties;
 import net.aneyra.block.AneyraSpongeBlock;
 import net.aneyra.block.AneyraWetSpongeBlock;
+import net.aneyra.fluid.AneyraLiquidBlock;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -386,58 +387,6 @@ public class ModBlocks {
                     ModTooltips.CLASSIC_0_0_12a_TOOLTIP
             );
 
-    public static final DeferredBlock<LiquidBlock> WATER_CLASSIC_0_0_12a = registerBlock(
-            "water_classic_0_0_12a",
-            properties -> new LiquidBlock(
-                    ModFluids.WATER_CLASSIC_0_0_12a.get(),
-                    properties
-                            .mapColor(MapColor.WATER)
-                            .replaceable()
-                            .noCollision()
-                            .strength(100.0F)
-                            .pushReaction(PushReaction.DESTROY)
-                            .noLootTable()
-                            .liquid()
-                            .sound(SoundType.EMPTY)
-            )
-    );
-
-    public static final DeferredBlock<LiquidBlock> LAVA_CLASSIC_0_0_12a = registerBlock(
-            "lava_classic_0_0_12a",
-            properties -> new LiquidBlock(
-                    ModFluids.LAVA_CLASSIC_0_0_12a.get(),
-                    properties
-                            .mapColor(MapColor.FIRE)
-                            .replaceable()
-                            .noCollision()
-                            .randomTicks()
-                            .strength(100.0F)
-                            .lightLevel(statex -> 15)
-                            .pushReaction(PushReaction.DESTROY)
-                            .noLootTable()
-                            .liquid()
-                            .sound(SoundType.EMPTY)
-            )
-    );
-
-    public static final DeferredBlock<LiquidBlock> LAVA_CLASSIC_0_0_13a = registerBlock(
-            "lava_classic_0_0_13a",
-            properties -> new LiquidBlock(
-                    ModFluids.LAVA_CLASSIC_0_0_13a.get(),
-                    properties
-                            .mapColor(MapColor.FIRE)
-                            .replaceable()
-                            .noCollision()
-                            .randomTicks()
-                            .strength(100.0F)
-                            .lightLevel(statex -> 15)
-                            .pushReaction(PushReaction.DESTROY)
-                            .noLootTable()
-                            .liquid()
-                            .sound(SoundType.EMPTY)
-            )
-    );
-
     public static final DeferredBlock<Block> SPONGE_CLASSIC_0_0_19a =
             registerBlock("sponge_classic_0_0_19a",
                     properties -> new OriginalSpongeBlock(
@@ -463,6 +412,18 @@ public class ModBlocks {
                                     .sponge(ModBlocks.SPONGE_CLASSIC_0_0_19a::get)
                     )
             );
+
+    public static final DeferredBlock<Block> OBSIDIAN_CLASSIC_0_28 = registerBlock(
+            "obsidian_classic_0_28",
+            properties -> new Block(
+                    properties
+                            .mapColor(MapColor.COLOR_BLACK)
+                            .instrument(NoteBlockInstrument.BASEDRUM)
+                            .requiresCorrectToolForDrops()
+                            .strength(50.0F, 1200.0F)
+            ),
+            ModTooltips.CLASSIC_0_28_TOOLTIP
+    );
 
     public static final DeferredBlock<Block> SANDSTONE_BETA_1_2 =
             registerBlock("sandstone_beta_1_2",
@@ -519,7 +480,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> ANEYRA_SPONGE_DEMO = registerBlock(
             "aneyra_sponge_demo",
-            properties -> new OriginalSpongeBlock(
+            properties -> new AneyraSpongeBlock(
                     properties
                             .mapColor(MapColor.COLOR_YELLOW)
                             .strength(0.6F)
@@ -542,6 +503,85 @@ public class ModBlocks {
                                     .sponge(ModBlocks.ANEYRA_SPONGE_DEMO::get)
                     )
             );
+
+
+
+
+    public static final DeferredBlock<AneyraLiquidBlock>
+            WATER_CLASSIC_0_0_12a = BLOCKS.registerBlock(
+            "water_classic_0_0_12a",
+            properties -> new AneyraLiquidBlock(
+                    ModFluids.WATER_CLASSIC_0_0_12a.get(),
+                    properties
+                            .mapColor(MapColor.WATER)
+                            .replaceable()
+                            .noCollision()
+                            .strength(100.0F)
+                            .pushReaction(PushReaction.DESTROY)
+                            .noLootTable()
+                            .liquid()
+                            .sound(SoundType.EMPTY)
+            )
+    );
+
+    public static final DeferredBlock<AneyraLiquidBlock>
+            WATER_ANEYRA_DEMO = BLOCKS.registerBlock(
+            "water_aneyra_demo",
+            properties -> new AneyraLiquidBlock(
+                    ModFluids.WATER_ANEYRA_DEMO.get(),
+                    properties
+                            .mapColor(MapColor.WATER)
+                            .replaceable()
+                            .noCollision()
+                            .strength(100.0F)
+                            .pushReaction(PushReaction.DESTROY)
+                            .noLootTable()
+                            .liquid()
+                            .sound(SoundType.EMPTY)
+            )
+    );
+
+    public static final DeferredBlock<AneyraLiquidBlock>
+            LAVA_CLASSIC_0_0_12a = BLOCKS.registerBlock(
+            "lava_classic_0_0_12a",
+            properties -> new AneyraLiquidBlock(
+                    ModFluids.LAVA_CLASSIC_0_0_12a.get(),
+                    properties
+                            .mapColor(MapColor.FIRE)
+                            .replaceable()
+                            .noCollision()
+                            .randomTicks()
+                            .strength(100.0F)
+                            .lightLevel(state -> 15)
+                            .pushReaction(PushReaction.DESTROY)
+                            .noLootTable()
+                            .liquid()
+                            .sound(SoundType.EMPTY),
+                    OBSIDIAN_CLASSIC_0_28.get(),
+                    COBBLESTONE_PRE_CLASSIC_RD_131655.get()
+            )
+    );
+
+    public static final DeferredBlock<AneyraLiquidBlock>
+            LAVA_CLASSIC_0_0_13a = BLOCKS.registerBlock(
+            "lava_classic_0_0_13a",
+            properties -> new AneyraLiquidBlock(
+                    ModFluids.LAVA_CLASSIC_0_0_13a.get(),
+                    properties
+                            .mapColor(MapColor.FIRE)
+                            .replaceable()
+                            .noCollision()
+                            .randomTicks()
+                            .strength(100.0F)
+                            .lightLevel(state -> 15)
+                            .pushReaction(PushReaction.DESTROY)
+                            .noLootTable()
+                            .liquid()
+                            .sound(SoundType.EMPTY),
+                    OBSIDIAN_CLASSIC_0_28.get(),
+                    COBBLESTONE_PRE_CLASSIC_RD_20090515.get()
+            )
+    );
 
 
      /*

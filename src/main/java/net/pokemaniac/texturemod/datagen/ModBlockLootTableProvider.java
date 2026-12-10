@@ -50,6 +50,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.SPONGE_CLASSIC_0_0_19a.get());
         dropSelf(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a.get());
 
+        dropSelf(ModBlocks.OBSIDIAN_CLASSIC_0_28.get());
+
         dropSelf(ModBlocks.SANDSTONE_BETA_1_2.get());
         add(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get(), createSlabItemTable(ModBlocks.SANDSTONE_SLAB_BETA_1_2.get()));
         dropSelf(ModBlocks.SANDSTONE_STAIRS_BETA_1_2.get());

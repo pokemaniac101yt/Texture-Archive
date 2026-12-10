@@ -1,9 +1,9 @@
-// 26.1.2	2026-12-08T22:08:10.8729351	Tags for minecraft:block mod id texturemod
+// 26.1.2	2026-12-09T16:24:42.2859596	Tags for minecraft:block mod id texturemod
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/animals_spawnable_on.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/blocks_wind_charge_explosions.json
 032d243e1739600550e306f04f2da31ea2d9df1b data/minecraft/tags/block/convertable_to_mud.json
 032d243e1739600550e306f04f2da31ea2d9df1b data/minecraft/tags/block/dirt.json
-82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/dragon_immune.json
+7d405af25a5ae803a0d46ae47a2a2532d25194bb data/minecraft/tags/block/dragon_immune.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/features_cannot_replace.json
 bf5c9b7ea3f32dcbfc0ec556bc887f193a12e6ed data/minecraft/tags/block/fence_gates.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/foxes_spawnable_on.json
@@ -13,7 +13,7 @@ bf5c9b7ea3f32dcbfc0ec556bc887f193a12e6ed data/minecraft/tags/block/fence_gates.j
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/infiniburn_end.json
 82f35d2d575042d6fb09fd1a7bdc557a35ec0eac data/minecraft/tags/block/infiniburn_overworld.json
 2bce64b3eedcfb1aa7726827985016520fe81294 data/minecraft/tags/block/mineable/hoe.json
-f931aeb8769699ce9376babdc30757fb20fdbfd8 data/minecraft/tags/block/mineable/pickaxe.json
+52fdde8fb660e8f63afb3cb6f4cb7feaf8a5f5e0 data/minecraft/tags/block/mineable/pickaxe.json
 ef006da275155d3a712baa7f3252d998d0b5b92b data/minecraft/tags/block/mineable/shovel.json
 184c95f8d7e1ba680f1cc774889a39f2e64da4fc data/minecraft/tags/block/overworld_carver_replaceables.json
 5177ddce870ec0800cc206c72855b4feade00c89 data/minecraft/tags/block/parrots_spawnable_on.json

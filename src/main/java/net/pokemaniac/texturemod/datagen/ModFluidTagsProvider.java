@@ -21,7 +21,9 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
         tag(FluidTags.WATER)
                 .add(ModFluids.WATER_CLASSIC_0_0_12a.get())
-                .add(ModFluids.FLOWING_WATER_CLASSIC_0_0_12a.get());
+                .add(ModFluids.FLOWING_WATER_CLASSIC_0_0_12a.get())
+                .add(ModFluids.WATER_ANEYRA_DEMO.get())
+                .add(ModFluids.FLOWING_WATER_ANEYRA_DEMO.get());
 
         tag(FluidTags.LAVA)
                 .add(ModFluids.LAVA_CLASSIC_0_0_12a.get())
