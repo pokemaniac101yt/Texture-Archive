@@ -1,0 +1,7 @@
+license="All Rights Reserved"
+
+[[mods]]
+modId="aneyra"
+version="${file.jarVersion}"
+displayName="Aneyra"
+description="A cross-loader Minecraft modding API."

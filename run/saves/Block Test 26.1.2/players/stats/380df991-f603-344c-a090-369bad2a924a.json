@@ -1,5 +1,9 @@
 {
   "stats": {
+    "minecraft:picked_up": {
+      "texturemod:oak_button_pre_classic_rd_20090515": 1,
+      "minecraft:flint_and_steel": 1
+    },
     "minecraft:dropped": {
       "minecraft:oak_fence_gate": 1,
       "minecraft:flint_and_steel": 1,
@@ -7,27 +11,6 @@
       "texturemod:oak_button_pre_classic_rd_20090515": 1,
       "minecraft:oak_fence": 1,
       "texturemod:oak_planks_pre_classic_rd_20090515": 1
-    },
-    "minecraft:custom": {
-      "minecraft:interact_with_crafting_table": 10,
-      "minecraft:time_since_rest": 121728,
-      "minecraft:walk_one_cm": 46147,
-      "minecraft:leave_game": 36,
-      "minecraft:play_time": 121728,
-      "minecraft:jump": 308,
-      "minecraft:time_since_death": 121728,
-      "minecraft:drop": 6,
-      "minecraft:sprint_one_cm": 19542,
-      "minecraft:fall_one_cm": 525,
-      "minecraft:total_world_time": 128051,
-      "minecraft:fly_one_cm": 219894,
-      "minecraft:walk_on_water_one_cm": 3490,
-      "minecraft:crouch_one_cm": 208,
-      "minecraft:sneak_time": 725
-    },
-    "minecraft:picked_up": {
-      "texturemod:oak_button_pre_classic_rd_20090515": 1,
-      "minecraft:flint_and_steel": 1
     },
     "minecraft:used": {
       "minecraft:oak_fence": 8,
@@ -45,6 +28,7 @@
       "minecraft:water_bucket": 8,
       "texturemod:sponge_classic_0_0_19a": 8,
       "texturemod:cobblestone_pre_classic_rd_20090515": 1,
+      "minecraft:brush": 47,
       "texturemod:iron_chisel": 18,
       "texturemod:stone_pre_classic_rd_20090515": 1,
       "texturemod:stone_slab_pre_classic_rd_20090515": 15,
@@ -53,6 +37,7 @@
       "minecraft:lava_bucket": 11,
       "minecraft:oak_button": 6,
       "texturemod:sandstone_beta_1_2": 27,
+      "minecraft:diorite": 11,
       "texturemod:oak_fence_gate_pre_classic_rd_20090515": 9,
       "minecraft:oak_slab": 10,
       "texturemod:netherite_chisel": 6,
@@ -72,6 +57,23 @@
       "minecraft:oak_pressure_plate": 6,
       "minecraft:oak_planks": 64,
       "minecraft:oak_fence_gate": 12
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 10,
+      "minecraft:time_since_rest": 123416,
+      "minecraft:walk_one_cm": 48478,
+      "minecraft:leave_game": 40,
+      "minecraft:play_time": 123416,
+      "minecraft:jump": 328,
+      "minecraft:time_since_death": 123416,
+      "minecraft:drop": 6,
+      "minecraft:sprint_one_cm": 21531,
+      "minecraft:fall_one_cm": 525,
+      "minecraft:total_world_time": 130144,
+      "minecraft:fly_one_cm": 233415,
+      "minecraft:walk_on_water_one_cm": 3490,
+      "minecraft:crouch_one_cm": 208,
+      "minecraft:sneak_time": 725
     }
   },
   "DataVersion": 4790

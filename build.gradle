@@ -37,6 +37,8 @@ base {
 // Mojang ships Java 25 to end users in 26.1.2, so mods should target Java 25.
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
+evaluationDependsOn(":aneyra")
+
 neoForge {
     // Specify the version of NeoForge to use.
     version = project.neo_version
@@ -100,6 +102,10 @@ neoForge {
         // multi mod projects should define one per mod
         "${mod_id}" {
             sourceSet(sourceSets.main)
+        }
+
+        aneyra {
+            sourceSet(project(":aneyra").sourceSets.main)
         }
     }
 }

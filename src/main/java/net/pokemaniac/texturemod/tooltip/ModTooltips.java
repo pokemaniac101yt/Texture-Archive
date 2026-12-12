@@ -63,5 +63,5 @@ public class ModTooltips {
             "tooltip.texturemod.snapshot_20091231_1856.tooltip";
 
     public static final String BETA_1_2_TOOLTIP =
-            "tooltip.texturemod.beta_1_2_tooltip";
+            "tooltip.texturemod.beta_1_2.tooltip";
 }
