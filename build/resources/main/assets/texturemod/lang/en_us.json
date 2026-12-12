@@ -148,9 +148,11 @@
   "creativetab.texturemod.pre_classic_blocks" : "Pre-Classic Blocks",
   "creativetab.texturemod.classic_blocks" : "Classic Blocks",
   "creativetab.texturemod.indev_blocks" : "Indev Blocks",
+  "creativetab.texturemod.beta_blocks" : "Beta Blocks",
 
 
-
+  "item.texturemod.water_bucket_old": "Water Bucket",
+  "item.texturemod.lava_bucket_old": "Lava Bucket",
   "block.texturemod.aneyra_sponge_demo" : "ANEYRA SPONGE DEMO",
   "block.texturemod.aneyra_wet_sponge_demo" : "ANEYRA WET SPONGE DEMO"
 }

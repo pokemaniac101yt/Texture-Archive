@@ -6,10 +6,16 @@
   "description": "A cross-loader Minecraft modding API.",
   "environment": "*",
   "license": "All-Rights-Reserved",
+  "entrypoints": {
+    "client": [
+      "net.aneyra.fabric.AneyraFabricClient"
+    ]
+  },
   "depends": {
     "fabricloader": "*",
     "minecraft": "26.1.2",
-    "java": ">=25"
+    "java": ">=25",
+    "fabric-api": "*"
   },
   "accessWidener": "aneyra.accesswidener"
 }

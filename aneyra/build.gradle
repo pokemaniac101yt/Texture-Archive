@@ -46,9 +46,7 @@ tasks.matching {
 sourceSets {
     main {
         java {
-            setSrcDirs([
-                rootProject.file("../Aneyra/src/main/java")
-            ])
+            srcDir rootProject.file("../Aneyra/src/main/java")
         }
     }
 }

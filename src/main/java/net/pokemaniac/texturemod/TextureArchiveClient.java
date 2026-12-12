@@ -24,27 +24,12 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
-import net.minecraft.server.packs.resources.ReloadableResourceManager;
-import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
-
 public class TextureArchiveClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
 
 		ModFluids.initializeClient();
-
-		ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
-			ReloadableResourceManager manager =
-					(ReloadableResourceManager)
-							client.getResourceManager();
-
-			manager.registerReloadListener(
-					(ResourceManagerReloadListener) resourceManager ->
-							AneyraSprites.restorePersistentSprites()
-			);
-		});
 
 		UseBlockCallback.EVENT.register((player, level, hand, hitResult) -> {
 
