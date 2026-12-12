@@ -65,7 +65,7 @@ public class ModCreativeModeTabs {
             Identifier.fromNamespaceAndPath(TextureArchive.MOD_ID, "04_beta_blocks"),
             FabricCreativeModeTab.builder()
                     .icon(() -> new ItemStack(ModBlocks.SANDSTONE_BETA_1_2))
-                    .title(Component.translatable("creativetab.texturemod.classic_blocks"))
+                    .title(Component.translatable("creativetab.texturemod.beta_blocks"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModBlocks.SANDSTONE_BETA_1_2);
                         output.accept(ModBlocks.SANDSTONE_STAIRS_BETA_1_2);

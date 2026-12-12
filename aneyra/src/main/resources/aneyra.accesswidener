@@ -10,3 +10,6 @@ mutable field net/minecraft/client/data/models/BlockModelGenerators FULL_BLOCK_M
 
 # Expose the blockstate generator functional interface
 transitive-accessible class net/minecraft/client/data/models/BlockModelGenerators$BlockStateGeneratorSupplier
+
+# Procedural sprite manipulation
+accessible field net/minecraft/client/renderer/texture/SpriteContents byMipLevel [Lcom/mojang/blaze3d/platform/NativeImage;

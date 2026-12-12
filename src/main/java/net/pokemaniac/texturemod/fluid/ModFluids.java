@@ -99,7 +99,7 @@ public class ModFluids {
                 "classic_0_0_12a",
                 AneyraFluidProperties.LavaProperties.of()
                         .heightFactor(8.0f)
-                        .stone(ModBlocks.STONE_PRE_CLASSIC_RD_20090515)
+                        .stone(() -> ModBlocks.STONE_PRE_CLASSIC_RD_20090515)
                         .bucket(() -> ModItems.LAVA_BUCKET_OLD),
                 ModBlocks.OBSIDIAN_CLASSIC_0_28,
                 ModBlocks.COBBLESTONE_PRE_CLASSIC_RD_131655
@@ -109,7 +109,7 @@ public class ModFluids {
                 "classic_0_0_13a",
                 AneyraFluidProperties.LavaProperties.of()
                         .heightFactor(8.0f)
-                        .stone(ModBlocks.STONE_PRE_CLASSIC_RD_20090515)
+                        .stone(() -> ModBlocks.STONE_PRE_CLASSIC_RD_20090515)
                         .bucket(() -> ModItems.LAVA_BUCKET_OLD),
                 ModBlocks.OBSIDIAN_CLASSIC_0_28,
                 ModBlocks.COBBLESTONE_PRE_CLASSIC_RD_20090515

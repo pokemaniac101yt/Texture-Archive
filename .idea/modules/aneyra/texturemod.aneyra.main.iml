@@ -86,7 +86,7 @@
     <orderEntry type="library" name="Gradle: org.lwjgl:lwjgl-tinyfd:3.4.1" level="project" />
     <orderEntry type="library" name="Gradle: org.lwjgl:lwjgl:3.4.1" level="project" />
     <orderEntry type="library" name="Gradle: org.slf4j:slf4j-api:2.0.17" level="project" />
-    <orderEntry type="library" name="Gradle: net.minecraft:minecraft-merged-e140b7562d:26.1.2" level="project" />
+    <orderEntry type="library" name="Gradle: net.minecraft:minecraft-merged-06295421bf:26.1.2" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-epoll:linux-aarch_64:4.2.7.Final" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-epoll:linux-x86_64:4.2.7.Final" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-kqueue:osx-aarch_64:4.2.7.Final" level="project" />
