@@ -8,8 +8,8 @@
         <option name="gradleJvm" value="#JAVA_HOME" />
         <option name="modules">
           <set>
+            <option value="$PROJECT_DIR$/../Aneyra/neoforge" />
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/aneyra" />
           </set>
         </option>
         <option name="resolveExternalAnnotations" value="true" />

@@ -11,3 +11,4 @@ plugins {
 rootProject.name = 'texturemod'
 
 include 'aneyra'
+project(':aneyra').projectDir = file('../Aneyra/neoforge')
