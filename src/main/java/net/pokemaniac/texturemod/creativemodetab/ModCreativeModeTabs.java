@@ -6,6 +6,8 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.pokemaniac.texturemod.TextureArchive;
@@ -83,12 +85,35 @@ public class ModCreativeModeTabs {
                     .icon(() -> new ItemStack(ModBlocks.ANEYRA_SPONGE_DEMO))
                     .title(Component.translatable("creativetab.texturemod.aneyra_demo"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(Blocks.COMMAND_BLOCK);
+                        output.accept(Items.DEBUG_STICK);
+
+                        output.accept(Items.BUCKET);
+                        output.accept(Items.WATER_BUCKET);
+                        output.accept(ModItems.WATER_BUCKET_OLD);
+                        output.accept(Items.LAVA_BUCKET);
+                        output.accept(ModItems.LAVA_BUCKET_OLD);
+
+                        output.accept(Blocks.DIORITE);
+                        output.accept(Blocks.DIORITE_WALL);
+                        output.accept(Items.BRUSH);
+
                         output.accept(ModBlocks.SANDSTONE_BETA_1_2);
-                        output.accept(ModBlocks.SANDSTONE_SLAB_BETA_1_2);
                         output.accept(ModBlocks.SANDSTONE_STAIRS_BETA_1_2);
+                        output.accept(ModBlocks.SANDSTONE_SLAB_BETA_1_2);
                         output.accept(ModBlocks.SANDSTONE_WALL_BETA_1_2);
+
+                        output.accept(ModBlocks.SPONGE_CLASSIC_0_0_19a);
+                        output.accept(ModBlocks.WET_SPONGE_CLASSIC_0_0_19a);
                         output.accept(ModBlocks.ANEYRA_SPONGE_DEMO);
                         output.accept(ModBlocks.ANEYRA_WET_SPONGE_DEMO);
+
+                        output.accept(Blocks.COBBLESTONE);
+                        output.accept(Blocks.STONE);
+                        output.accept(Blocks.OBSIDIAN);
+                        output.accept(ModBlocks.COBBLESTONE_PRE_CLASSIC_RD_20090515);
+                        output.accept(ModBlocks.STONE_PRE_CLASSIC_RD_20090515);
+                        output.accept(ModBlocks.OBSIDIAN_CLASSIC_0_28);
                     }).build());
 
 
