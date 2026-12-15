@@ -28,7 +28,7 @@ public class OriginalSpongeBlock extends AneyraSpongeBlock {
             }
 
             if (level.getFluidState(pos).is(fluid)
-                    && (level.getBlockState(pos).getBlock() instanceof LiquidBlock || level.getBlockState(pos).getBlock() instanceof AneyraLiquidBlock)) {
+                    && level.getBlockState(pos).getBlock() instanceof LiquidBlock || level.getBlockState(pos).getBlock() instanceof AneyraLiquidBlock) {
                 if (level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3)) {
                     absorbed = true;
                 }
