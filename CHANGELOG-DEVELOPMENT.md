@@ -19,6 +19,7 @@
 ### Security
 
 ### Known Limitations
+- Vanilla sponges do not recognize modded fluids
 
 ## [neoforge-0.1.0-alpha.1] - 12.14.2026
 
