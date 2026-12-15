@@ -2,6 +2,7 @@ package net.pokemaniac.texturemod.block;
 
 import net.aneyra.block.AneyraBlockProperties;
 import net.aneyra.block.AneyraSpongeBlock;
+import net.aneyra.fluid.AneyraLiquidBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -27,7 +28,7 @@ public class OriginalSpongeBlock extends AneyraSpongeBlock {
             }
 
             if (level.getFluidState(pos).is(fluid)
-                    && level.getBlockState(pos).getBlock() instanceof LiquidBlock) {
+                    && level.getBlockState(pos).getBlock() instanceof LiquidBlock || level.getBlockState(pos).getBlock() instanceof AneyraLiquidBlock) {
                 if (level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3)) {
                     absorbed = true;
                 }
