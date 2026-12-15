@@ -143,6 +143,16 @@ dependencies {
 
     implementation project(":aneyra")
     accessTransformers project(":aneyra")
+
+    if (project.hasProperty("bundleAneyra")) {
+        jarJar files("../Aneyra/build/libs/aneyra-${minecraft_version}-${aneyra_version}.jar")
+    }
+}
+
+if (project.hasProperty("bundleAneyra")) {
+    tasks.named("jar", Jar) {
+        archiveClassifier = "bundled"
+    }
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
