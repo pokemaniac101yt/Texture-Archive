@@ -1,5 +1,10 @@
 # Development Changelog
 
+## [fabric-0.1.0-alpha.5]
+
+## Changed
+- Aneyra dependency changed from 0.1.0-alpha.3 to 0.1.0-alpha.4
+
 ## [fabric-0.1.0-alpha.4]
 
 ## Added

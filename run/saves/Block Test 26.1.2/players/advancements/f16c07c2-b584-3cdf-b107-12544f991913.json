@@ -269,5 +269,17 @@
     },
     "done": true
   },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-15 00:28:23 -0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-15 00:28:23 -0800"
+    },
+    "done": true
+  },
   "DataVersion": 4790
 }

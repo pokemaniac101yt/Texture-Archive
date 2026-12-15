@@ -1,21 +1,22 @@
 {
   "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 4084,
+      "minecraft:time_since_rest": 2742,
+      "minecraft:walk_one_cm": 4971,
+      "minecraft:total_world_time": 2783,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 25691,
+      "minecraft:play_time": 2742,
+      "minecraft:jump": 67,
+      "minecraft:time_since_death": 2742
+    },
     "minecraft:used": {
       "minecraft:stone": 2,
       "texturemod:oak_slab_pre_classic_rd_20090515": 6,
+      "minecraft:brush": 4,
       "texturemod:stone_pre_classic_rd_20090515": 1,
       "texturemod:oak_stairs_pre_classic_rd_20090515": 1
-    },
-    "minecraft:custom": {
-      "minecraft:sprint_one_cm": 4084,
-      "minecraft:time_since_rest": 2688,
-      "minecraft:walk_one_cm": 4971,
-      "minecraft:total_world_time": 2729,
-      "minecraft:leave_game": 2,
-      "minecraft:fly_one_cm": 25691,
-      "minecraft:play_time": 2688,
-      "minecraft:jump": 67,
-      "minecraft:time_since_death": 2688
     }
   },
   "DataVersion": 4790
