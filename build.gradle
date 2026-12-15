@@ -144,7 +144,7 @@ dependencies {
     implementation project(":aneyra")
     accessTransformers project(":aneyra")
 
-    if (project.hasProperty("bundleAneyra")) {
+    if (!project.hasProperty("standalone")) {
         jarJar files("../Aneyra/build/libs/aneyra-${minecraft_version}-${aneyra_version}.jar")
     }
 }
