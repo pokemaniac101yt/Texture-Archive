@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<module external.linked.project.id="texturemod:test" external.linked.project.path="$MODULE_DIR$/../.." external.root.project.path="$MODULE_DIR$/../.." external.system.id="GRADLE" external.system.module.group="net.pokemaniac.texturemod" external.system.module.type="sourceSet" external.system.module.version="fabric-0.1.0-alpha+2026-12-14.02" type="JAVA_MODULE" version="4">
+<module external.linked.project.id="texturemod:test" external.linked.project.path="$MODULE_DIR$/../.." external.root.project.path="$MODULE_DIR$/../.." external.system.id="GRADLE" external.system.module.group="net.pokemaniac.texturemod" external.system.module.type="sourceSet" external.system.module.version="0.1.0-alpha.1" type="JAVA_MODULE" version="4">
   <component name="FacetManager">
     <facet type="minecraft" name="Minecraft">
       <configuration>
         <autoDetectTypes>
           <platformType>FABRIC</platformType>
           <platformType>MIXIN</platformType>
-          <platformType>MCP</platformType>
         </autoDetectTypes>
         <projectReimportVersion>1</projectReimportVersion>
       </configuration>
@@ -24,7 +23,7 @@
     <orderEntry type="module" module-name="texturemod.main" />
     <orderEntry type="library" name="Gradle: net.fabricmc:fabric-loader:0.19.2" level="project" />
     <orderEntry type="library" name="Gradle: net.fabricmc.fabric-api:fabric-api:0.150.0+26.1.2" level="project" />
-    <orderEntry type="module" module-name="net.pokemaniac.texturemod.texturemod.aneyra.main" />
+    <orderEntry type="module" module-name="texturemod.aneyra.main" />
     <orderEntry type="library" name="Gradle: org.ow2.asm:asm:9.9" level="project" />
     <orderEntry type="library" name="Gradle: org.ow2.asm:asm-analysis:9.9" level="project" />
     <orderEntry type="library" name="Gradle: org.ow2.asm:asm-commons:9.9" level="project" />
@@ -82,7 +81,7 @@
     <orderEntry type="library" name="Gradle: org.lwjgl:lwjgl-tinyfd:3.4.1" level="project" />
     <orderEntry type="library" name="Gradle: org.lwjgl:lwjgl:3.4.1" level="project" />
     <orderEntry type="library" name="Gradle: org.slf4j:slf4j-api:2.0.17" level="project" />
-    <orderEntry type="library" name="Gradle: net.minecraft:minecraft-merged-7defbec567:26.1.2" level="project" />
+    <orderEntry type="library" name="Gradle: net.minecraft:minecraft-merged-619293fead:26.1.2" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-epoll:linux-aarch_64:4.2.7.Final" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-epoll:linux-x86_64:4.2.7.Final" level="project" />
     <orderEntry type="library" name="Gradle: io.netty:netty-transport-native-kqueue:osx-aarch_64:4.2.7.Final" level="project" />
