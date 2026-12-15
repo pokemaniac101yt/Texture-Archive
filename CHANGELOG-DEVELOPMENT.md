@@ -1,5 +1,10 @@
 # Development Changelog
 
+## [fabric-0.1.0-alpha.4]
+
+## Added
+- Debug Stick to Aneyra Demo creative tab
+
 ## [fabric-0.1.0-alpha.3]
 
 ### Fixed

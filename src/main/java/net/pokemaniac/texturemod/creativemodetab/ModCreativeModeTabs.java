@@ -84,6 +84,7 @@ public class ModCreativeModeTabs {
                     .title(Component.literal("Aneyra DEMO"))
                     .displayItems(((parameters, output) -> {
                         output.accept(Blocks.COMMAND_BLOCK);
+                        output.accept(Items.DEBUG_STICK);
 
                         output.accept(Items.BUCKET);
                         output.accept(Items.WATER_BUCKET);
